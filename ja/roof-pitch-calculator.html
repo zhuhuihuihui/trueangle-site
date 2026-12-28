@@ -1,0 +1,107 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>屋根勾配計算：x/12・角度・%・垂木の長さ</title>
+<meta name="description" content="無料の屋根勾配計算ツール。立ち上がりと水平距離、12あたりの勾配、角度、%を相互換算し、スパンから垂木の長さと棟の高さを求めます。">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="屋根勾配計算：x/12・角度・%・垂木の長さ"><meta property="og:description" content="無料の屋根勾配計算ツール。立ち上がりと水平距離、12あたりの勾配、角度、%を相互換算し、スパンから垂木の長さと棟の高さを求めます。">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/ja/roof-pitch-calculator.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="屋根勾配計算：x/12・角度・%・垂木の長さ">
+<meta name="twitter:description" content="無料の屋根勾配計算ツール。立ち上がりと水平距離、12あたりの勾配、角度、%を相互換算し、スパンから垂木の長さと棟の高さを求めます。"><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/ja/roof-pitch-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/trueangle-site/de/roof-pitch-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/trueangle-site/es/roof-pitch-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/trueangle-site/fr/roof-pitch-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/trueangle-site/ja/roof-pitch-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/trueangle-site/ko/roof-pitch-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/trueangle-site/zh-hans/roof-pitch-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/trueangle-site/zh-hant/roof-pitch-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><meta property="og:locale" content="ja_JP"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "屋根勾配計算ツール", "url": "https://scottzhu.com/trueangle-site/ja/roof-pitch-calculator.html", "description": "立ち上がりと水平距離、12あたりの屋根勾配、角度、%を相互換算し、スパンから垂木の長さと棟の高さを求めます。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "JavaScriptが必要です", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/", "sameAs": ["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ja", "mainEntity": [{"@type": "Question", "name": "屋根勾配を角度に換算するには？", "acceptedAnswer": {"@type": "Answer", "text": "屋根勾配を角度に換算するには、立ち上がりを12で割ってアークタンジェントを取ります：角度 = arctan(勾配 ÷ 12)。6/12の屋根は arctan(0.5) = 26.6° です。"}}, {"@type": "Question", "name": "スパンから垂木の長さはどう計算しますか？", "acceptedAnswer": {"@type": "Answer", "text": "垂木の長さを求めるときの水平距離はスパンの半分で、垂木の長さ = 水平距離 × √(1 + (勾配 ÷ 12)²) です。スパン24フィート、6/12なら、水平距離は12フィートで、垂木は 12 × 1.118 = 13.42フィート（軒の出を除く）です。"}}, {"@type": "Question", "name": "垂木の長さはそのまま切断する長さですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、垂木の長さは切断する長さではありません。壁の線から棟の中心線まで、垂木の上端に沿った理論上の長さです。切る前に棟木の厚みの半分を差し引き、軒の出と鼻先の切り落としを加えてください。"}}, {"@type": "Question", "name": "4/12の屋根は何度で、何%ですか？", "acceptedAnswer": {"@type": "Answer", "text": "4/12の屋根は18.4°で、勾配は33%です。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">屋根勾配計算</a><a href="online-protractor.html">分度器</a><a href="roof-pitch-chart.html">屋根勾配の早見表</a><a href="../slope-percent-to-degrees.html">勾配と角度（英語）</a><a href="../support">サポート</a></nav>
+<p class="k">無料ツール · ブラウザで動作</p>
+<h1>屋根勾配計算ツール</h1>
+<p>立ち上がりと水平距離、12あたりの勾配、角度、%のどれかを入力すると、残りが自動で埋まります。スパンを入れると垂木の長さと棟の高さがわかります。すべてこのページの中で動きます。</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid">
+<div><label for="rise">立ち上がり</label><input id="rise" type="number" inputmode="decimal" min="0" step="any" value="6"></div>
+<div><label for="run">水平距離</label><input id="run" type="number" inputmode="decimal" min="0" step="any" value="12"></div></div>
+<div class="grid3">
+<div><label for="pitch">勾配（x/12）</label><input id="pitch" type="number" inputmode="decimal" min="0" step="any"></div>
+<div><label for="deg">角度（°）</label><input id="deg" type="number" inputmode="decimal" min="0" max="84.9" step="any"></div>
+<div><label for="pct">勾配（%）</label><input id="pct" type="number" inputmode="decimal" min="0" step="any"></div></div>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+<h2>スパンから垂木の長さを求める</h2>
+<div class="grid3">
+<div><label for="span">スパン（壁から壁）</label><input id="span" type="number" inputmode="decimal" min="0" step="any" value="24"></div>
+<div><label for="oh">軒の出（水平）</label><input id="oh" type="number" inputmode="decimal" min="0" step="any" value="1"></div>
+<div><label for="unit">単位</label><select id="unit"><option value="ft">フィート</option><option value="in">インチ</option><option value="m">メートル</option></select></div></div>
+<div class="out" aria-live="polite"><p class="big" id="raf">–</p><p id="rafd"></p></div>
+</form>
+
+<h2>使い方</h2>
+<p>水準器とメジャーで屋根を測った場合は、立ち上がりと水平距離を同じ単位で入力してください（米国では水平距離12インチが一般的ですが、どんな水平距離でも使えます）。7/12のように勾配がわかっている場合は、勾配の欄に7と入力します。傾斜計や図面の角度（度）や、勾配の%から始めることもできます。いま入力している欄に、ほかの欄が合わせて変わります。</p>
+<p>垂木の場合は、建物の外壁から外壁までのスパンと、壁から外側へ水平に測った軒の出を入力します。結果は、両側が同じ勾配の単純な切妻屋根の平垂木の長さです。</p>
+<h2>数値の意味</h2>
+<ul><li><strong>勾配</strong>は水平12インチあたりの立ち上がり（インチ）です：勾配 = 12 × 立ち上がり ÷ 水平距離。</li>
+<li><strong>角度</strong>は水平からの屋根の角度です：arctan(勾配 ÷ 12)。12/12の屋根は45°です。</li>
+<li><strong>勾配（%）</strong>は 立ち上がり ÷ 水平距離 × 100 で、6/12は50%です。</li>
+<li><strong>水平距離</strong>はスパンの半分で、<strong>棟の高さ</strong>は壁の上端から棟までの高さです：水平距離 × 勾配 ÷ 12。</li>
+<li><strong>垂木の長さ</strong>は 水平距離 × 勾配係数 √(1 + (勾配 ÷ 12)²) で、壁の線から棟の中心線まで上端に沿って測った長さです。軒の出は、その長さに同じ係数を掛けた分が加わります。</li></ul>
+<p>垂木の値は墨付け用の長さで、切断寸法ではありません。棟木の厚みの半分を差し引き、垂木の欠き込みと鼻先の切り落としを見込んでください。施工前に地域の基準と屋根材メーカーの最小勾配を確認してください。印刷用の表は<a href="roof-pitch-chart.html">屋根勾配の早見表</a>を、道路やスロープの勾配は<a href="../slope-percent-to-degrees.html">slope percent to degrees</a>（英語）をご覧ください。</p>
+
+<h2>よくある質問</h2>
+<h3>屋根勾配を角度に換算するには？</h3>
+<p>屋根勾配を角度に換算するには、立ち上がりを12で割ってアークタンジェントを取ります：角度 = arctan(勾配 ÷ 12)。6/12の屋根は arctan(0.5) = 26.6° です。</p>
+<h3>スパンから垂木の長さはどう計算しますか？</h3>
+<p>垂木の長さを求めるときの水平距離はスパンの半分で、垂木の長さ = 水平距離 × √(1 + (勾配 ÷ 12)²) です。スパン24フィート、6/12なら、水平距離は12フィートで、垂木は 12 × 1.118 = 13.42フィート（軒の出を除く）です。</p>
+<h3>垂木の長さはそのまま切断する長さですか？</h3>
+<p>いいえ、垂木の長さは切断する長さではありません。壁の線から棟の中心線まで、垂木の上端に沿った理論上の長さです。切る前に棟木の厚みの半分を差し引き、軒の出と鼻先の切り落としを加えてください。</p>
+<h3>4/12の屋根は何度で、何%ですか？</h3>
+<p>4/12の屋根は18.4°で、勾配は33%です。</p>
+
+<div class="cta"><h2>iPhoneで完全版を使う</h2>
+<p>この計算には測定値が必要です。Trueangleならそれを測れます。iPhoneを垂木や屋根に当てると角度を0.1°単位で読み取り、12あたりの屋根勾配と%も同じ画面に表示します。分度器、傾斜計、水平器は無料で広告はありません。買い切りのTrueangle Proでは、地上から、または写真で屋根のラインを測れるカメラ分度器と、角度の保存が加わります。</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-ja">App Store で Trueangle をダウンロード</a></p></div>
+<footer>© 2026 Scott Zhu (App Store のデベロッパ名: 建慧 朱) · <a href="../privacy">プライバシー</a> · <a href="../support">サポート</a> · <a href="https://scottzhu.com/apps.html">その他のアプリ</a><!--langs--><br><span class="langs"><a href="../roof-pitch-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/roof-pitch-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/roof-pitch-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/roof-pitch-calculator.html" hreflang="fr" lang="fr">Français</a> · <span lang="ja" aria-current="page">日本語</span> · <a href="../ko/roof-pitch-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/roof-pitch-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/roof-pitch-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../angle.js"></script>
+<script>
+(function () {
+  var A = window.Angle, $ = function (id) { return document.getElementById(id); };
+  var pitch = 6;
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) ? v : NaN; }
+  function r(v, d) { return String(+v.toFixed(d)); }
+  function setAll(except) {
+    var d = A.degFromPitch(pitch);
+    if (except !== "pitch") $("pitch").value = r(pitch, 2);
+    if (except !== "deg") $("deg").value = r(d, 2);
+    if (except !== "pct") $("pct").value = r(pitch / 12 * 100, 1);
+    if (except !== "rise" && except !== "run") { var run = num("run") > 0 ? num("run") : 12; $("run").value = r(run, 3); $("rise").value = r(run * pitch / 12, 3); }
+  }
+  function ftin(ft) {
+    var eighths = Math.round(ft * 12 * 8), f = Math.floor(eighths / 96), rest = eighths - f * 96, inch = Math.floor(rest / 8), e = rest % 8;
+    var frac = ["", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e];
+    return f + "′ " + inch + (frac ? " " + frac : "") + "″";
+  }
+  function len(v, u) { return u === "ft" ? r(v, 2) + " ft (" + ftin(v) + ")" : u === "in" ? r(v, 2) + " in" : r(v, 3) + " m"; }
+  function show() {
+    var ok = isFinite(pitch) && pitch >= 0 && A.pitch12(A.degFromPitch(pitch)) !== null;
+    if (!ok) { $("res").textContent = "85°未満の勾配を入力してください"; $("detail").textContent = ""; $("raf").textContent = "–"; $("rafd").textContent = ""; return; }
+    var d = A.degFromPitch(pitch);
+    $("res").textContent = r(pitch, 2) + "/12 · " + A.label(d) + " · " + Math.round(pitch / 12 * 100) + "%";
+    $("detail").textContent = pitch < 2 ? "緩勾配または陸屋根：通常はシングルではなく防水シートなどのメンブレン系屋根材です。" : pitch < 4 ? "緩勾配：多くのシングル材でルーフィングの追加が必要です。" : pitch <= 9 ? "住宅の屋根で一般的な範囲です。" : "急勾配：多くの屋根業者が追加の安全装備を使います。";
+    var span = num("span"), oh = num("oh") || 0, u = $("unit").value;
+    if (!(span > 0)) { $("raf").textContent = "スパンを入力してください"; $("rafd").textContent = ""; return; }
+    var x = A.rafter(span, pitch, oh);
+    $("raf").textContent = "垂木 " + len(x.length, u);
+    $("rafd").textContent = "水平距離 " + len(x.run, u) + " · 棟の高さ " + len(x.rise, u) + (oh > 0 ? " · 軒の出を含めて " + len(x.total, u) : "") + " · 勾配係数 " + x.slopeFactor.toFixed(3);
+  }
+  function from(id) {
+    var v = num(id);
+    if (id === "rise" || id === "run") { var rise = num("rise"), run = num("run"); pitch = run > 0 && rise >= 0 ? 12 * rise / run : NaN; }
+    else if (id === "pitch") pitch = v;
+    else if (id === "deg") pitch = v >= 0 && v < 85 ? A.pitch12(v) : NaN;
+    else if (id === "pct") pitch = v * 12 / 100;
+    if (isFinite(pitch)) setAll(id);
+    show();
+  }
+  ["rise", "run", "pitch", "deg", "pct"].forEach(function (id) { $(id).addEventListener("input", function () { from(id); }); });
+  ["span", "oh", "unit"].forEach(function (id) { $(id).addEventListener("input", show); $(id).addEventListener("change", show); });
+  setAll(); show();
+})();
+</script></body></html>

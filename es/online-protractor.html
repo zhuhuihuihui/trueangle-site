@@ -1,0 +1,164 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transportador online: mide ángulos en pantalla gratis</title>
+<meta name="description" content="Transportador online gratis: arrastra dos brazos para medir cualquier ángulo en la pantalla, a 0,1°. En el móvil también lee la inclinación como un nivel.">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Transportador online: mide ángulos en pantalla gratis"><meta property="og:description" content="Transportador online gratis: arrastra dos brazos para medir cualquier ángulo en la pantalla, a 0,1°. En el móvil también lee la inclinación como un nivel.">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/es/online-protractor.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Transportador online: mide ángulos en pantalla gratis">
+<meta name="twitter:description" content="Transportador online gratis: arrastra dos brazos para medir cualquier ángulo en la pantalla, a 0,1°. En el móvil también lee la inclinación como un nivel."><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/es/online-protractor.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/online-protractor.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/trueangle-site/de/online-protractor.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/trueangle-site/es/online-protractor.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/trueangle-site/fr/online-protractor.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/trueangle-site/ja/online-protractor.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/trueangle-site/ko/online-protractor.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/trueangle-site/zh-hans/online-protractor.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/trueangle-site/zh-hant/online-protractor.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/online-protractor.html"><meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Transportador online", "url": "https://scottzhu.com/trueangle-site/es/online-protractor.html", "description": "Un transportador en pantalla con dos brazos que se arrastran, y un nivel de inclinación opcional que usa el sensor de movimiento del teléfono.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requiere JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/", "sameAs": ["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "es"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Cómo se usa un transportador online?", "acceptedAnswer": {"@type": "Answer", "text": "Un transportador online se usa apoyando el objeto en la pantalla, o alineándolo con una imagen en ella, con el vértice en el punto central. Arrastra un brazo por un lado y el otro brazo por el segundo lado, y lee el ángulo entre ellos."}}, {"@type": "Question", "name": "¿Puedo medir un ángulo con el móvil en el navegador?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, con el móvil puedes medir un ángulo en el navegador de forma aproximada. Toca Usar sensor de movimiento, permite el acceso al movimiento y apoya el teléfono de canto o déjalo plano. Los navegadores dan el sensor en bruto, sin calibrar, así que cuenta con errores de un grado o así."}}, {"@type": "Question", "name": "¿Se envía algún dato?", "acceptedAnswer": {"@type": "Answer", "text": "No, este transportador no envía ningún dato. El transportador y las lecturas de movimiento funcionan en tu navegador y no se envía ni se guarda nada."}}, {"@type": "Question", "name": "¿Por qué la lectura va de 0 a 180 grados?", "acceptedAnswer": {"@type": "Answer", "text": "La lectura va de 0 a 180 grados porque funciona como un transportador de medio círculo. El ángulo cóncavo, 360 menos la lectura, aparece debajo."}}]}</script>
+</head><body><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">Calculadora de pendiente de tejado</a><a href="online-protractor.html">Transportador</a><a href="roof-pitch-chart.html">Tabla de pendientes</a><a href="../slope-percent-to-degrees.html">Pendiente a grados (EN)</a><a href="../support">Soporte</a></nav>
+<p class="k">Herramienta gratuita · funciona en el navegador</p>
+<h1>Transportador online</h1>
+<p>Arrastra los dos brazos para medir un ángulo en la pantalla. En un teléfono, también puedes usar su sensor de movimiento como nivel. Nada sale de tu navegador.</p>
+
+<div class="tool">
+<svg class="protractor" id="pro" viewBox="0 0 400 226" role="group" aria-label="Transportador. Usa los tiradores de los dos brazos para fijar el ángulo.">
+<path d="M20 206 A180 180 0 0 1 380 206 Z" fill="#0d1638" stroke="#46538a" stroke-width="1.5"/>
+<g id="ticks" stroke="#93a0c8"></g><g id="nums" fill="#c3cbe8" font-size="10" text-anchor="middle" font-family="ui-monospace,Menlo,monospace"></g>
+<path id="arc" fill="rgba(255,204,77,.22)" stroke="none"/>
+<line id="armA" x1="200" y1="206" stroke="#8fb3ff" stroke-width="3" stroke-linecap="round"/>
+<line id="armB" x1="200" y1="206" stroke="#ffcc4d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="200" cy="206" r="4" fill="#f1f4ff"/>
+<g class="handle" id="hA" tabindex="0" role="slider" aria-label="Ángulo del brazo azul" aria-valuemin="0" aria-valuemax="180"><circle r="13" fill="#8fb3ff" stroke="#0b1230" stroke-width="2"/></g>
+<g class="handle" id="hB" tabindex="0" role="slider" aria-label="Ángulo del brazo dorado" aria-valuemin="0" aria-valuemax="180"><circle r="13" fill="#ffcc4d" stroke="#0b1230" stroke-width="2"/></g>
+</svg>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+<p class="note">Arrastra un tirador, o toca un tirador y usa las teclas de flecha (Mayús para 10°). Toca en cualquier punto del transportador para llevar allí el brazo más cercano.</p>
+<button type="button" id="reset">Restablecer brazos</button>
+</div>
+
+<h2>Nivel con el teléfono (opcional)</h2>
+<div class="tool">
+<p>En un teléfono, apóyalo de canto para leer el ángulo de ese canto, o déjalo plano para un nivel de burbuja de dos ejes. La lectura usa el sensor de movimiento del navegador y se queda en tu teléfono.</p>
+<button type="button" id="motion">Usar sensor de movimiento</button><button type="button" id="zero" hidden>Poner a cero aquí</button>
+<div class="out" aria-live="polite"><p class="big" id="lvl">–</p><p id="lvld" class="note">Sin iniciar.</p></div>
+<div class="bubble" id="bubble" hidden aria-hidden="true"><i id="dot"></i></div>
+</div>
+
+<h2>Cómo usarlo</h2>
+<p><strong>En pantalla:</strong> pon el vértice del ángulo que quieres medir en el punto blanco central, en la parte inferior del transportador. Arrastra el brazo azul a lo largo de un lado y el brazo dorado a lo largo del otro. El número grande es el ángulo entre los brazos; debajo aparecen el ángulo de cada brazo respecto a la línea base y el ángulo cóncavo (360° menos la lectura). Sirve para una pieza pequeña apoyada en la pantalla de una tableta o un teléfono, un dibujo impreso sostenido delante o una imagen que estés mirando. Una pantalla más grande da una lectura más precisa.</p>
+<p><strong>Con el sensor de movimiento:</strong> toca <em>Usar sensor de movimiento</em>. En el iPhone, Safari pide permiso para usar el movimiento y la orientación; toca Permitir. Apoya el teléfono por su canto largo o corto contra la superficie: el número es el ángulo de ese canto respecto a la horizontal, la misma lectura que da un inclinómetro. Déjalo plano para un nivel de burbuja con inclinación izquierda–derecha y delante–detrás. <em>Poner a cero aquí</em> fija la posición actual como cero, para medir respecto a una superficie que no está nivelada.</p>
+<h2>¿Qué precisión tiene?</h2>
+<p>El transportador en pantalla es tan preciso como tu puntería: los brazos se mueven en pasos de 0,1° y la lectura es exacta para donde los coloques. La lectura de movimiento es menos precisa. Los navegadores pasan el sensor del teléfono sin calibrar y con algo de suavizado, así que cuenta con errores de alrededor de un grado, y más si la funda del teléfono es irregular. Para trabajos importantes, es mejor una herramienta calibrada: Trueangle en el iPhone se calibra de extremo a extremo como un nivel de burbuja y lee a 0,1°.</p>
+<p>¿Necesitas la pendiente por 12 o el porcentaje en vez de grados? Usa la <a href="roof-pitch-calculator.html">calculadora de pendiente de tejado</a> o la tabla <a href="../slope-percent-to-degrees.html">slope to degrees</a> (en inglés).</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cómo se usa un transportador online?</h3>
+<p>Un transportador online se usa apoyando el objeto en la pantalla, o alineándolo con una imagen en ella, con el vértice en el punto central. Arrastra un brazo por un lado y el otro brazo por el segundo lado, y lee el ángulo entre ellos.</p>
+<h3>¿Puedo medir un ángulo con el móvil en el navegador?</h3>
+<p>Sí, con el móvil puedes medir un ángulo en el navegador de forma aproximada. Toca Usar sensor de movimiento, permite el acceso al movimiento y apoya el teléfono de canto o déjalo plano. Los navegadores dan el sensor en bruto, sin calibrar, así que cuenta con errores de un grado o así.</p>
+<h3>¿Se envía algún dato?</h3>
+<p>No, este transportador no envía ningún dato. El transportador y las lecturas de movimiento funcionan en tu navegador y no se envía ni se guarda nada.</p>
+<h3>¿Por qué la lectura va de 0 a 180 grados?</h3>
+<p>La lectura va de 0 a 180 grados porque funciona como un transportador de medio círculo. El ángulo cóncavo, 360 menos la lectura, aparece debajo.</p>
+
+<div class="cta"><h2>La versión completa en el iPhone</h2>
+<p>Trueangle es un transportador, inclinómetro y nivel de burbuja calibrado para iPhone. Lee a 0,1°, cambia solo entre canto y plano, muestra la pendiente en porcentaje y la pendiente de tejado por 12, y tiene Fijar y Cero. Todo eso es gratis y sin anuncios. Trueangle Pro, una compra única, añade un transportador con cámara que mide ángulos a los que no llegas, desde la cámara en directo o una foto, y ángulos guardados con exportación CSV.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-es">Descargar Trueangle en el App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nombre de desarrollador en el App Store: 建慧 朱) · <a href="../privacy">Privacidad</a> · <a href="../support">Soporte</a> · <a href="https://scottzhu.com/apps.html">Más apps</a><!--langs--><br><span class="langs"><a href="../online-protractor.html" hreflang="en" lang="en">English</a> · <a href="../de/online-protractor.html" hreflang="de" lang="de">Deutsch</a> · <span lang="es" aria-current="page">Español</span> · <a href="../fr/online-protractor.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/online-protractor.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/online-protractor.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/online-protractor.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/online-protractor.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../angle.js"></script>
+<script>
+(function () {
+  var A = window.Angle, $ = function (id) { return document.getElementById(id); };
+  // Decimal comma for this page's language; values in the number inputs keep the dot.
+  function T(id, s) { $(id).textContent = String(s).replace(/(\d)\.(\d)/g, "$1,$2"); }
+  var CX = 200, CY = 206, R = 180, NS = "http://www.w3.org/2000/svg", arms = { A: 0, B: 60 }, active = null;
+  function pt(deg, r) { var a = deg * Math.PI / 180; return [CX + r * Math.cos(a), CY - r * Math.sin(a)]; }
+  (function draw() {
+    var t = "", n = "";
+    for (var d = 0; d <= 180; d++) {
+      var len = d % 10 === 0 ? 16 : d % 5 === 0 ? 10 : 5, p = pt(d, R), q = pt(d, R - len);
+      t += '<line x1="' + p[0].toFixed(2) + '" y1="' + p[1].toFixed(2) + '" x2="' + q[0].toFixed(2) + '" y2="' + q[1].toFixed(2) + '"' + (d % 10 ? ' stroke-width="0.6"' : '') + "/>";
+      if (d % 10 === 0) { var m = pt(d, R - 28); n += '<text x="' + m[0].toFixed(1) + '" y="' + (m[1] + 3.5).toFixed(1) + '">' + d + "</text>"; }
+    }
+    $("ticks").innerHTML = t; $("nums").innerHTML = n;
+  })();
+  function update() {
+    ["A", "B"].forEach(function (k) {
+      var e = pt(arms[k], R - 2), h = pt(arms[k], R - 66);
+      $("arm" + k).setAttribute("x2", e[0]); $("arm" + k).setAttribute("y2", e[1]);
+      $("h" + k).setAttribute("transform", "translate(" + h[0] + " " + h[1] + ")");
+      $("h" + k).setAttribute("aria-valuenow", arms[k].toFixed(1)); $("h" + k).setAttribute("aria-valuetext", arms[k].toFixed(1) + " grados");
+    });
+    var lo = Math.min(arms.A, arms.B), hi = Math.max(arms.A, arms.B), s = pt(lo, 60), e = pt(hi, 60);
+    $("arc").setAttribute("d", "M" + CX + " " + CY + " L" + s[0] + " " + s[1] + " A60 60 0 0 0 " + e[0] + " " + e[1] + " Z");
+    var between = A.between(arms.A, arms.B);
+    T("res", A.label(between));
+    T("detail", "Brazo azul " + A.label(arms.A) + " · brazo dorado " + A.label(arms.B) + " · cóncavo " + A.label(360 - between));
+  }
+  function angleAt(evt) {
+    var svg = $("pro"), p = svg.createSVGPoint(); p.x = evt.clientX; p.y = evt.clientY;
+    var l = p.matrixTransform(svg.getScreenCTM().inverse());
+    var d = Math.atan2(CY - l.y, l.x - CX) * 180 / Math.PI;
+    if (d < -90) d = 180; else if (d < 0) d = 0;
+    return Math.round(d * 10) / 10;
+  }
+  $("pro").addEventListener("pointerdown", function (evt) {
+    var d = angleAt(evt), h = evt.target.closest(".handle");
+    active = h ? h.id.slice(1) : (Math.abs(d - arms.A) <= Math.abs(d - arms.B) ? "A" : "B");
+    arms[active] = d; update(); $("h" + active).focus({ preventScroll: true });
+    this.setPointerCapture(evt.pointerId); evt.preventDefault();
+  });
+  $("pro").addEventListener("pointermove", function (evt) { if (active) { arms[active] = angleAt(evt); update(); } });
+  ["pointerup", "pointercancel"].forEach(function (t) { $("pro").addEventListener(t, function () { active = null; }); });
+  ["A", "B"].forEach(function (k) {
+    $("h" + k).addEventListener("keydown", function (evt) {
+      var step = evt.shiftKey ? 10 : 1, v = arms[k], map = { ArrowUp: step, ArrowRight: -step, ArrowDown: -step, ArrowLeft: step, PageUp: 10, PageDown: -10 };
+      if (evt.key in map) v += map[evt.key]; else if (evt.key === "Home") v = 0; else if (evt.key === "End") v = 180; else return;
+      arms[k] = Math.max(0, Math.min(180, Math.round(v * 10) / 10)); update(); evt.preventDefault();
+    });
+  });
+  $("reset").addEventListener("click", function () { arms.A = 0; arms.B = 60; update(); });
+  update();
+
+  // Optional motion level. Permission is requested only from this tap (iOS 13+ requirement).
+  var zero = { edge: 0, x: 0, y: 0 }, last = null, got = false, smooth = null;
+  function onOrient(e) {
+    if (e.beta === null || e.gamma === null) return;
+    got = true;
+    var g = A.gravityFromOrientation(e.beta, e.gamma);
+    smooth = smooth ? { x: smooth.x + (g.x - smooth.x) * 0.25, y: smooth.y + (g.y - smooth.y) * 0.25, z: smooth.z + (g.z - smooth.z) * 0.25 } : g;
+    var flat = A.tiltFromFlat(smooth) < 45;
+    if (flat) {
+      var t = A.flatTilt(smooth), x = t.x - zero.x, y = t.y - zero.y;
+      last = { flat: true, x: t.x, y: t.y };
+      T("lvl", "X " + A.label(x) + " · Y " + A.label(y));
+      T("lvld", "En plano: inclinación izquierda–derecha (X) y delante–detrás (Y).");
+      $("bubble").hidden = false;
+      var k = 3.2, bx = Math.max(-65, Math.min(65, -x * k)), by = Math.max(-65, Math.min(65, y * k));
+      $("dot").style.transform = "translate(" + bx + "px," + by + "px)";
+    } else {
+      var a = A.edgeAngle(smooth);
+      last = { flat: false, edge: a };
+      var v = a - zero.edge, p = A.pitch12(v);
+      T("lvl", A.label(Math.abs(v)));
+      T("lvld", "De canto: ángulo respecto a la horizontal" + (p !== null ? " · " + (Math.round(Math.abs(p) * 10) / 10) + "/12 de pendiente de tejado · " + Math.round(Math.abs(A.percent(v))) + "% de pendiente" : "") + ".");
+      $("bubble").hidden = true;
+    }
+  }
+  function start() {
+    window.addEventListener("deviceorientation", onOrient);
+    $("zero").hidden = false; T("lvld", "Esperando al sensor de movimiento…");
+    setTimeout(function () { if (!got) T("lvld", "No hay lecturas del sensor de movimiento. Funciona en teléfonos y tabletas, no en la mayoría de los ordenadores."); }, 3000);
+  }
+  $("motion").addEventListener("click", function () {
+    if (typeof DeviceOrientationEvent === "undefined") { T("lvld", "Este navegador no admite el sensor de movimiento."); return; }
+    if (typeof DeviceOrientationEvent.requestPermission === "function") {
+      DeviceOrientationEvent.requestPermission().then(function (s) {
+        if (s === "granted") start(); else T("lvld", "No se permitió el acceso al movimiento. El transportador en pantalla de arriba sigue funcionando. Para permitirlo, recarga la página y vuelve a tocar.");
+      }).catch(function () { T("lvld", "El acceso al movimiento necesita una página segura y un toque. Recarga e inténtalo de nuevo."); });
+    } else start();
+  });
+  $("zero").addEventListener("click", function () {
+    if (!last) return;
+    if (last.flat) { zero.x = last.x; zero.y = last.y; } else zero.edge = last.edge;
+    T("lvld", "Puesto a cero. Las lecturas ahora son relativas a esta posición.");
+  });
+})();
+</script></body></html>

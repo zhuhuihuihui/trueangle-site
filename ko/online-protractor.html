@@ -1,0 +1,162 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>온라인 각도기: 화면에서 무료로 각도 재기</title>
+<meta name="description" content="무료 온라인 각도기: 두 팔을 끌어 화면 위의 어떤 각도든 0.1°까지 잽니다. 휴대폰에서는 기울기를 읽어 수평계로도 쓸 수 있습니다.">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="온라인 각도기: 화면에서 무료로 각도 재기"><meta property="og:description" content="무료 온라인 각도기: 두 팔을 끌어 화면 위의 어떤 각도든 0.1°까지 잽니다. 휴대폰에서는 기울기를 읽어 수평계로도 쓸 수 있습니다.">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/ko/online-protractor.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="온라인 각도기: 화면에서 무료로 각도 재기">
+<meta name="twitter:description" content="무료 온라인 각도기: 두 팔을 끌어 화면 위의 어떤 각도든 0.1°까지 잽니다. 휴대폰에서는 기울기를 읽어 수평계로도 쓸 수 있습니다."><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/ko/online-protractor.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/online-protractor.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/trueangle-site/de/online-protractor.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/trueangle-site/es/online-protractor.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/trueangle-site/fr/online-protractor.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/trueangle-site/ja/online-protractor.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/trueangle-site/ko/online-protractor.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/trueangle-site/zh-hans/online-protractor.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/trueangle-site/zh-hant/online-protractor.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/online-protractor.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "온라인 각도기", "url": "https://scottzhu.com/trueangle-site/ko/online-protractor.html", "description": "끌어서 움직이는 두 팔이 있는 화면 각도기와, 휴대폰 모션 센서를 쓰는 선택형 기울기 수평계.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript 필요", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/", "sameAs": ["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "온라인 각도기는 어떻게 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "온라인 각도기는 물체를 화면에 올리거나 화면의 그림에 맞추고, 꼭짓점을 중심점에 둔 채 씁니다. 한 팔을 한쪽 변을 따라, 다른 팔을 두 번째 변을 따라 끈 뒤 두 팔 사이의 각도를 읽으세요."}}, {"@type": "Question", "name": "브라우저에서 휴대폰으로 각도를 잴 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 브라우저에서 휴대폰으로 대략적인 각도를 잴 수 있습니다. 모션 센서 사용을 탭하고 모션 접근을 허용한 뒤, 휴대폰을 모서리로 세우거나 평평하게 놓으세요. 브라우저는 보정되지 않은 센서 값을 주므로 1° 정도의 오차를 예상하세요."}}, {"@type": "Question", "name": "데이터가 어딘가로 전송되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요, 이 각도기는 데이터를 전송하지 않습니다. 각도기와 모션 값은 브라우저에서 작동하며 아무것도 전송하거나 저장하지 않습니다."}}, {"@type": "Question", "name": "값이 왜 0~180°로 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "값이 0~180°로 나오는 것은 반원 각도기처럼 작동하기 때문입니다. 우각(360에서 값을 뺀 각)은 그 아래에 표시됩니다."}}]}</script>
+</head><body><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">지붕 경사 계산기</a><a href="online-protractor.html">각도기</a><a href="roof-pitch-chart.html">지붕 경사표</a><a href="../slope-percent-to-degrees.html">경사도와 각도(영어)</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>온라인 각도기</h1>
+<p>두 팔을 끌어 화면 위의 각도를 재세요. 휴대폰에서는 모션 센서를 수평계로도 쓸 수 있습니다. 브라우저 밖으로 나가는 것은 없습니다.</p>
+
+<div class="tool">
+<svg class="protractor" id="pro" viewBox="0 0 400 226" role="group" aria-label="각도기. 두 팔의 손잡이로 각도를 맞추세요.">
+<path d="M20 206 A180 180 0 0 1 380 206 Z" fill="#0d1638" stroke="#46538a" stroke-width="1.5"/>
+<g id="ticks" stroke="#93a0c8"></g><g id="nums" fill="#c3cbe8" font-size="10" text-anchor="middle" font-family="ui-monospace,Menlo,monospace"></g>
+<path id="arc" fill="rgba(255,204,77,.22)" stroke="none"/>
+<line id="armA" x1="200" y1="206" stroke="#8fb3ff" stroke-width="3" stroke-linecap="round"/>
+<line id="armB" x1="200" y1="206" stroke="#ffcc4d" stroke-width="3" stroke-linecap="round"/>
+<circle cx="200" cy="206" r="4" fill="#f1f4ff"/>
+<g class="handle" id="hA" tabindex="0" role="slider" aria-label="파란 팔 각도" aria-valuemin="0" aria-valuemax="180"><circle r="13" fill="#8fb3ff" stroke="#0b1230" stroke-width="2"/></g>
+<g class="handle" id="hB" tabindex="0" role="slider" aria-label="금색 팔 각도" aria-valuemin="0" aria-valuemax="180"><circle r="13" fill="#ffcc4d" stroke="#0b1230" stroke-width="2"/></g>
+</svg>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+<p class="note">손잡이를 끌거나, 손잡이를 탭한 뒤 화살표 키를 쓰세요(Shift는 10°). 각도기 아무 곳이나 탭하면 가까운 팔이 그곳으로 옵니다.</p>
+<button type="button" id="reset">팔 초기화</button>
+</div>
+
+<h2>휴대폰 수평계(선택)</h2>
+<div class="tool">
+<p>휴대폰을 한 모서리로 세우면 그 모서리의 각도를, 평평하게 놓으면 2축 기포 수평계를 보여 줍니다. 값은 브라우저의 모션 센서를 쓰며 휴대폰 안에만 남습니다.</p>
+<button type="button" id="motion">모션 센서 사용</button><button type="button" id="zero" hidden>여기서 0점</button>
+<div class="out" aria-live="polite"><p class="big" id="lvl">–</p><p id="lvld" class="note">시작 안 함.</p></div>
+<div class="bubble" id="bubble" hidden aria-hidden="true"><i id="dot"></i></div>
+</div>
+
+<h2>사용 방법</h2>
+<p><strong>화면에서:</strong> 재려는 각의 꼭짓점을 각도기 아래쪽의 흰 중심점에 맞추세요. 파란 팔을 한쪽 변을 따라, 금색 팔을 다른 변을 따라 끕니다. 큰 숫자가 두 팔 사이의 각도이고, 그 아래에 각 팔의 기준선 각도와 우각(360°에서 값을 뺀 각)이 나옵니다. 태블릿이나 휴대폰 화면에 올린 작은 부품, 화면에 대고 있는 인쇄 도면, 보고 있는 그림에 쓸 수 있습니다. 화면이 클수록 더 정밀하게 읽힙니다.</p>
+<p><strong>모션 센서로:</strong> <em>모션 센서 사용</em>을 탭하세요. iPhone에서는 Safari가 동작 및 방향 사용 권한을 묻습니다. 허용을 탭하세요. 휴대폰의 긴 모서리나 짧은 모서리를 면에 대고 세우면 그 모서리의 수평 기준 각도가 나옵니다. 경사계와 같은 값입니다. 평평하게 놓으면 좌우와 앞뒤 기울기를 보여 주는 기포 수평계가 됩니다. <em>여기서 0점</em>은 현재 위치를 0으로 정해, 수평이 아닌 면을 기준으로 잴 수 있게 합니다.</p>
+<h2>얼마나 정확한가요?</h2>
+<p>화면 각도기의 정확도는 맞추는 솜씨에 달려 있습니다. 팔은 0.1°씩 움직이고, 놓은 위치에 대해서는 값이 정확합니다. 모션 값은 정확도가 떨어집니다. 브라우저는 휴대폰 센서를 보정 없이 약간 평활화해 넘기므로 1° 안팎의 오차를 예상하세요. 휴대폰 케이스가 고르지 않으면 오차가 더 커집니다. 중요한 작업에는 보정된 도구가 낫습니다. iPhone의 Trueangle는 수평계처럼 앞뒤를 바꿔 보정하고 0.1°까지 읽습니다.</p>
+<p>각도 대신 12당 경사나 %가 필요하다면 <a href="roof-pitch-calculator.html">지붕 경사 계산기</a>나 <a href="../slope-percent-to-degrees.html">slope to degrees 표</a>(영어)를 쓰세요.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>온라인 각도기는 어떻게 쓰나요?</h3>
+<p>온라인 각도기는 물체를 화면에 올리거나 화면의 그림에 맞추고, 꼭짓점을 중심점에 둔 채 씁니다. 한 팔을 한쪽 변을 따라, 다른 팔을 두 번째 변을 따라 끈 뒤 두 팔 사이의 각도를 읽으세요.</p>
+<h3>브라우저에서 휴대폰으로 각도를 잴 수 있나요?</h3>
+<p>네, 브라우저에서 휴대폰으로 대략적인 각도를 잴 수 있습니다. 모션 센서 사용을 탭하고 모션 접근을 허용한 뒤, 휴대폰을 모서리로 세우거나 평평하게 놓으세요. 브라우저는 보정되지 않은 센서 값을 주므로 1° 정도의 오차를 예상하세요.</p>
+<h3>데이터가 어딘가로 전송되나요?</h3>
+<p>아니요, 이 각도기는 데이터를 전송하지 않습니다. 각도기와 모션 값은 브라우저에서 작동하며 아무것도 전송하거나 저장하지 않습니다.</p>
+<h3>값이 왜 0~180°로 나오나요?</h3>
+<p>값이 0~180°로 나오는 것은 반원 각도기처럼 작동하기 때문입니다. 우각(360에서 값을 뺀 각)은 그 아래에 표시됩니다.</p>
+
+<div class="cta"><h2>iPhone에서 정식 버전 사용하기</h2>
+<p>Trueangle는 iPhone용 보정 가능한 각도기, 경사계, 기포 수평계입니다. 0.1°까지 읽고, 모서리와 평평한 상태를 자동으로 전환하며, 경사(%)와 12당 지붕 경사를 보여 주고, 고정과 0점 기능이 있습니다. 모두 무료이며 광고가 없습니다. 한 번 구매하는 Trueangle Pro는 손이 닿지 않는 각도를 실시간 카메라 화면이나 사진으로 재는 카메라 각도기와, CSV 내보내기가 되는 각도 저장을 더합니다.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-ko">App Store에서 Trueangle 다운로드</a></p></div>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../online-protractor.html" hreflang="en" lang="en">English</a> · <a href="../de/online-protractor.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/online-protractor.html" hreflang="es" lang="es">Español</a> · <a href="../fr/online-protractor.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/online-protractor.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/online-protractor.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/online-protractor.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../angle.js"></script>
+<script>
+(function () {
+  var A = window.Angle, $ = function (id) { return document.getElementById(id); };
+  var CX = 200, CY = 206, R = 180, NS = "http://www.w3.org/2000/svg", arms = { A: 0, B: 60 }, active = null;
+  function pt(deg, r) { var a = deg * Math.PI / 180; return [CX + r * Math.cos(a), CY - r * Math.sin(a)]; }
+  (function draw() {
+    var t = "", n = "";
+    for (var d = 0; d <= 180; d++) {
+      var len = d % 10 === 0 ? 16 : d % 5 === 0 ? 10 : 5, p = pt(d, R), q = pt(d, R - len);
+      t += '<line x1="' + p[0].toFixed(2) + '" y1="' + p[1].toFixed(2) + '" x2="' + q[0].toFixed(2) + '" y2="' + q[1].toFixed(2) + '"' + (d % 10 ? ' stroke-width="0.6"' : '') + "/>";
+      if (d % 10 === 0) { var m = pt(d, R - 28); n += '<text x="' + m[0].toFixed(1) + '" y="' + (m[1] + 3.5).toFixed(1) + '">' + d + "</text>"; }
+    }
+    $("ticks").innerHTML = t; $("nums").innerHTML = n;
+  })();
+  function update() {
+    ["A", "B"].forEach(function (k) {
+      var e = pt(arms[k], R - 2), h = pt(arms[k], R - 66);
+      $("arm" + k).setAttribute("x2", e[0]); $("arm" + k).setAttribute("y2", e[1]);
+      $("h" + k).setAttribute("transform", "translate(" + h[0] + " " + h[1] + ")");
+      $("h" + k).setAttribute("aria-valuenow", arms[k].toFixed(1)); $("h" + k).setAttribute("aria-valuetext", arms[k].toFixed(1) + "도");
+    });
+    var lo = Math.min(arms.A, arms.B), hi = Math.max(arms.A, arms.B), s = pt(lo, 60), e = pt(hi, 60);
+    $("arc").setAttribute("d", "M" + CX + " " + CY + " L" + s[0] + " " + s[1] + " A60 60 0 0 0 " + e[0] + " " + e[1] + " Z");
+    var between = A.between(arms.A, arms.B);
+    $("res").textContent = A.label(between);
+    $("detail").textContent = "파란 팔 " + A.label(arms.A) + " · 금색 팔 " + A.label(arms.B) + " · 우각 " + A.label(360 - between);
+  }
+  function angleAt(evt) {
+    var svg = $("pro"), p = svg.createSVGPoint(); p.x = evt.clientX; p.y = evt.clientY;
+    var l = p.matrixTransform(svg.getScreenCTM().inverse());
+    var d = Math.atan2(CY - l.y, l.x - CX) * 180 / Math.PI;
+    if (d < -90) d = 180; else if (d < 0) d = 0;
+    return Math.round(d * 10) / 10;
+  }
+  $("pro").addEventListener("pointerdown", function (evt) {
+    var d = angleAt(evt), h = evt.target.closest(".handle");
+    active = h ? h.id.slice(1) : (Math.abs(d - arms.A) <= Math.abs(d - arms.B) ? "A" : "B");
+    arms[active] = d; update(); $("h" + active).focus({ preventScroll: true });
+    this.setPointerCapture(evt.pointerId); evt.preventDefault();
+  });
+  $("pro").addEventListener("pointermove", function (evt) { if (active) { arms[active] = angleAt(evt); update(); } });
+  ["pointerup", "pointercancel"].forEach(function (t) { $("pro").addEventListener(t, function () { active = null; }); });
+  ["A", "B"].forEach(function (k) {
+    $("h" + k).addEventListener("keydown", function (evt) {
+      var step = evt.shiftKey ? 10 : 1, v = arms[k], map = { ArrowUp: step, ArrowRight: -step, ArrowDown: -step, ArrowLeft: step, PageUp: 10, PageDown: -10 };
+      if (evt.key in map) v += map[evt.key]; else if (evt.key === "Home") v = 0; else if (evt.key === "End") v = 180; else return;
+      arms[k] = Math.max(0, Math.min(180, Math.round(v * 10) / 10)); update(); evt.preventDefault();
+    });
+  });
+  $("reset").addEventListener("click", function () { arms.A = 0; arms.B = 60; update(); });
+  update();
+
+  // Optional motion level. Permission is requested only from this tap (iOS 13+ requirement).
+  var zero = { edge: 0, x: 0, y: 0 }, last = null, got = false, smooth = null;
+  function onOrient(e) {
+    if (e.beta === null || e.gamma === null) return;
+    got = true;
+    var g = A.gravityFromOrientation(e.beta, e.gamma);
+    smooth = smooth ? { x: smooth.x + (g.x - smooth.x) * 0.25, y: smooth.y + (g.y - smooth.y) * 0.25, z: smooth.z + (g.z - smooth.z) * 0.25 } : g;
+    var flat = A.tiltFromFlat(smooth) < 45;
+    if (flat) {
+      var t = A.flatTilt(smooth), x = t.x - zero.x, y = t.y - zero.y;
+      last = { flat: true, x: t.x, y: t.y };
+      $("lvl").textContent = "X " + A.label(x) + " · Y " + A.label(y);
+      $("lvld").textContent = "평평하게 놓임: 좌우(X)와 앞뒤(Y) 기울기.";
+      $("bubble").hidden = false;
+      var k = 3.2, bx = Math.max(-65, Math.min(65, -x * k)), by = Math.max(-65, Math.min(65, y * k));
+      $("dot").style.transform = "translate(" + bx + "px," + by + "px)";
+    } else {
+      var a = A.edgeAngle(smooth);
+      last = { flat: false, edge: a };
+      var v = a - zero.edge, p = A.pitch12(v);
+      $("lvl").textContent = A.label(Math.abs(v));
+      $("lvld").textContent = "모서리로 세움: 수평 기준 각도" + (p !== null ? " · " + (Math.round(Math.abs(p) * 10) / 10) + "/12 지붕 경사 · " + Math.round(Math.abs(A.percent(v))) + "% 경사" : "") + ".";
+      $("bubble").hidden = true;
+    }
+  }
+  function start() {
+    window.addEventListener("deviceorientation", onOrient);
+    $("zero").hidden = false; $("lvld").textContent = "모션 센서를 기다리는 중…";
+    setTimeout(function () { if (!got) $("lvld").textContent = "모션 센서 값이 없습니다. 휴대폰과 태블릿에서 작동하며 대부분의 컴퓨터에서는 작동하지 않습니다."; }, 3000);
+  }
+  $("motion").addEventListener("click", function () {
+    if (typeof DeviceOrientationEvent === "undefined") { $("lvld").textContent = "이 브라우저는 모션 센서를 지원하지 않습니다."; return; }
+    if (typeof DeviceOrientationEvent.requestPermission === "function") {
+      DeviceOrientationEvent.requestPermission().then(function (s) {
+        if (s === "granted") start(); else $("lvld").textContent = "모션 접근이 허용되지 않았습니다. 위의 화면 각도기는 계속 쓸 수 있습니다. 허용하려면 페이지를 새로 고친 뒤 다시 탭하세요.";
+      }).catch(function () { $("lvld").textContent = "모션 접근에는 보안 페이지와 탭이 필요합니다. 새로 고친 뒤 다시 시도하세요."; });
+    } else start();
+  });
+  $("zero").addEventListener("click", function () {
+    if (!last) return;
+    if (last.flat) { zero.x = last.x; zero.y = last.y; } else zero.edge = last.edge;
+    $("lvld").textContent = "0점을 잡았습니다. 이제 이 위치를 기준으로 측정합니다.";
+  });
+})();
+</script></body></html>

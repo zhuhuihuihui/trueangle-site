@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>屋頂斜率計算機：x/12、角度、百分比、椽木長度</title>
+<meta name="description" content="免費屋頂斜率計算機：在升高與水平長度、每 12 的斜率、角度和坡度百分比之間換算，並依跨距算出椽木長度和屋脊高度。">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="屋頂斜率計算機：x/12、角度、百分比、椽木長度"><meta property="og:description" content="免費屋頂斜率計算機：在升高與水平長度、每 12 的斜率、角度和坡度百分比之間換算，並依跨距算出椽木長度和屋脊高度。">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/zh-hant/roof-pitch-calculator.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="屋頂斜率計算機：x/12、角度、百分比、椽木長度">
+<meta name="twitter:description" content="免費屋頂斜率計算機：在升高與水平長度、每 12 的斜率、角度和坡度百分比之間換算，並依跨距算出椽木長度和屋脊高度。"><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/zh-hant/roof-pitch-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/trueangle-site/de/roof-pitch-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/trueangle-site/es/roof-pitch-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/trueangle-site/fr/roof-pitch-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/trueangle-site/ja/roof-pitch-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/trueangle-site/ko/roof-pitch-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/trueangle-site/zh-hans/roof-pitch-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/trueangle-site/zh-hant/roof-pitch-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_CN"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "屋頂斜率計算機", "url": "https://scottzhu.com/trueangle-site/zh-hant/roof-pitch-calculator.html", "description": "在升高與水平長度、每 12 的屋頂斜率、角度和坡度百分比之間換算，並依跨距算出椽木長度和屋脊高度。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "需要 JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/", "sameAs": ["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "zh-Hant"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "屋頂斜率怎麼換算成角度？", "acceptedAnswer": {"@type": "Answer", "text": "屋頂斜率換算成角度的方法是用升高除以 12 再取反正切：角度 = arctan(斜率 ÷ 12)。6/12 的屋頂是 arctan(0.5) = 26.6°。"}}, {"@type": "Question", "name": "怎麼依跨距計算椽木長度？", "acceptedAnswer": {"@type": "Answer", "text": "計算椽木長度時，水平長度是跨距的一半，椽木長度 = 水平長度 × √(1 + (斜率 ÷ 12)²)。跨距 24 英尺、斜率 6/12 時，水平長度為 12 英尺，椽木長 12 × 1.118 = 13.42 英尺（不含出簷）。"}}, {"@type": "Question", "name": "椽木長度就是裁切長度嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不是，椽木長度不是裁切長度。它是沿椽木上緣從牆線到屋脊中心線的理論長度。裁切前要扣除屋脊板厚度的一半，並加上出簷和尾端切口。"}}, {"@type": "Question", "name": "4/12 的屋頂是幾度、多少百分比？", "acceptedAnswer": {"@type": "Answer", "text": "4/12 的屋頂是 18.4°，坡度為 33%。"}}]}</script>
+</head><body><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">屋頂斜率計算機</a><a href="online-protractor.html">量角器</a><a href="roof-pitch-chart.html">屋頂斜率表</a><a href="../slope-percent-to-degrees.html">坡度換算角度（英文）</a><a href="../support">支援</a></nav>
+<p class="k">免費工具 · 在瀏覽器中執行</p>
+<h1>屋頂斜率計算機</h1>
+<p>輸入升高和水平長度、每 12 的斜率、角度或坡度百分比中的任一項，其餘會自動填好。再加上跨距，就能得到椽木長度和屋脊高度。所有計算都在本頁完成。</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid">
+<div><label for="rise">升高</label><input id="rise" type="number" inputmode="decimal" min="0" step="any" value="6"></div>
+<div><label for="run">水平長度</label><input id="run" type="number" inputmode="decimal" min="0" step="any" value="12"></div></div>
+<div class="grid3">
+<div><label for="pitch">斜率（x/12）</label><input id="pitch" type="number" inputmode="decimal" min="0" step="any"></div>
+<div><label for="deg">角度（°）</label><input id="deg" type="number" inputmode="decimal" min="0" max="84.9" step="any"></div>
+<div><label for="pct">坡度（%）</label><input id="pct" type="number" inputmode="decimal" min="0" step="any"></div></div>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+<h2>依跨距計算椽木長度</h2>
+<div class="grid3">
+<div><label for="span">跨距（牆到牆）</label><input id="span" type="number" inputmode="decimal" min="0" step="any" value="24"></div>
+<div><label for="oh">出簷（水平）</label><input id="oh" type="number" inputmode="decimal" min="0" step="any" value="1"></div>
+<div><label for="unit">單位</label><select id="unit"><option value="ft">英尺</option><option value="in">英吋</option><option value="m">公尺</option></select></div></div>
+<div class="out" aria-live="polite"><p class="big" id="raf">–</p><p id="rafd"></p></div>
+</form>
+
+<h2>使用方法</h2>
+<p>如果你用水平尺和捲尺量了屋頂，請用同一單位輸入升高和水平長度（美國習慣用 12 英吋的水平長度，但任何水平長度都可以）。如果已知斜率，例如 7/12，就在斜率欄輸入 7。也可以從角度（來自傾角儀或圖面）或坡度百分比開始。你正在輸入的那一欄，就是其他各欄跟隨的依據。</p>
+<p>計算椽木時，輸入建築從外牆到外牆的跨距，以及從牆外水平量出的出簷長度。結果是兩側斜率相同的簡單雙斜屋頂的一般椽木長度。</p>
+<h2>這些數字的意思</h2>
+<ul><li><strong>斜率</strong>是每 12 英吋水平長度的升高（英吋）：斜率 = 12 × 升高 ÷ 水平長度。</li>
+<li><strong>角度</strong>是屋頂相對水平的角度：arctan(斜率 ÷ 12)。12/12 的屋頂是 45°。</li>
+<li><strong>坡度百分比</strong>是 升高 ÷ 水平長度 × 100，所以 6/12 是 50%。</li>
+<li><strong>水平長度</strong>是跨距的一半，<strong>屋脊高度</strong>是屋脊高出牆頂的距離：水平長度 × 斜率 ÷ 12。</li>
+<li><strong>椽木長度</strong>是 水平長度 × 斜率係數 √(1 + (斜率 ÷ 12)²)，沿椽木上緣從牆線量到屋脊中心線。出簷按自身長度乘以同一係數另外加上。</li></ul>
+<p>椽木數值是放樣長度，不是裁切清單：要扣除屋脊板厚度的一半，並考慮椽木的搭接切口和尾端切口。施工前請查閱當地法規和屋面材料廠商的最小斜率。可列印的表格見<a href="roof-pitch-chart.html">屋頂斜率表</a>；道路和坡道的坡度見 <a href="../slope-percent-to-degrees.html">slope percent to degrees</a>（英文）。</p>
+
+<h2>常見問題</h2>
+<h3>屋頂斜率怎麼換算成角度？</h3>
+<p>屋頂斜率換算成角度的方法是用升高除以 12 再取反正切：角度 = arctan(斜率 ÷ 12)。6/12 的屋頂是 arctan(0.5) = 26.6°。</p>
+<h3>怎麼依跨距計算椽木長度？</h3>
+<p>計算椽木長度時，水平長度是跨距的一半，椽木長度 = 水平長度 × √(1 + (斜率 ÷ 12)²)。跨距 24 英尺、斜率 6/12 時，水平長度為 12 英尺，椽木長 12 × 1.118 = 13.42 英尺（不含出簷）。</p>
+<h3>椽木長度就是裁切長度嗎？</h3>
+<p>不是，椽木長度不是裁切長度。它是沿椽木上緣從牆線到屋脊中心線的理論長度。裁切前要扣除屋脊板厚度的一半，並加上出簷和尾端切口。</p>
+<h3>4/12 的屋頂是幾度、多少百分比？</h3>
+<p>4/12 的屋頂是 18.4°，坡度為 33%。</p>
+
+<div class="cta"><h2>在 iPhone 上使用完整版</h2>
+<p>這個計算機需要一個測量值，Trueangle 可以幫你測：把 iPhone 立在椽木或屋面上，它會讀出精確到 0.1° 的角度，並在同一個畫面顯示每 12 的屋頂斜率和坡度百分比。量角器、傾角儀和氣泡水平儀免費且無廣告。一次性購買的 Trueangle Pro 增加相機量角器（可從地面或在照片中測量屋頂線）和儲存角度。</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-zh-hant">從 App Store 下載 Trueangle</a></p></div>
+<footer>© 2026 Scott Zhu （App Store 開發者名稱：建慧 朱） · <a href="../privacy">隱私權</a> · <a href="../support">支援</a> · <a href="https://scottzhu.com/apps.html">更多 App</a><!--langs--><br><span class="langs"><a href="../roof-pitch-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/roof-pitch-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/roof-pitch-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/roof-pitch-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/roof-pitch-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/roof-pitch-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/roof-pitch-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <span lang="zh-Hant" aria-current="page">繁體中文</span></span><!--/langs--></footer></main>
+<script src="../angle.js"></script>
+<script>
+(function () {
+  var A = window.Angle, $ = function (id) { return document.getElementById(id); };
+  var pitch = 6;
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) ? v : NaN; }
+  function r(v, d) { return String(+v.toFixed(d)); }
+  function setAll(except) {
+    var d = A.degFromPitch(pitch);
+    if (except !== "pitch") $("pitch").value = r(pitch, 2);
+    if (except !== "deg") $("deg").value = r(d, 2);
+    if (except !== "pct") $("pct").value = r(pitch / 12 * 100, 1);
+    if (except !== "rise" && except !== "run") { var run = num("run") > 0 ? num("run") : 12; $("run").value = r(run, 3); $("rise").value = r(run * pitch / 12, 3); }
+  }
+  function ftin(ft) {
+    var eighths = Math.round(ft * 12 * 8), f = Math.floor(eighths / 96), rest = eighths - f * 96, inch = Math.floor(rest / 8), e = rest % 8;
+    var frac = ["", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e];
+    return f + "′ " + inch + (frac ? " " + frac : "") + "″";
+  }
+  function len(v, u) { return u === "ft" ? r(v, 2) + " ft (" + ftin(v) + ")" : u === "in" ? r(v, 2) + " in" : r(v, 3) + " m"; }
+  function show() {
+    var ok = isFinite(pitch) && pitch >= 0 && A.pitch12(A.degFromPitch(pitch)) !== null;
+    if (!ok) { $("res").textContent = "請輸入小於 85° 的斜率"; $("detail").textContent = ""; $("raf").textContent = "–"; $("rafd").textContent = ""; return; }
+    var d = A.degFromPitch(pitch);
+    $("res").textContent = r(pitch, 2) + "/12 · " + A.label(d) + " · " + Math.round(pitch / 12 * 100) + "%";
+    $("detail").textContent = pitch < 2 ? "低斜率或平屋頂：通常使用防水膜，而不是瀝青瓦。" : pitch < 4 ? "低斜率：許多瀝青瓦在這裡需要加鋪防水底層。" : pitch <= 9 ? "住宅屋頂的常見範圍。" : "陡斜：大多數屋頂工人會使用額外的安全裝備。";
+    var span = num("span"), oh = num("oh") || 0, u = $("unit").value;
+    if (!(span > 0)) { $("raf").textContent = "請輸入跨距"; $("rafd").textContent = ""; return; }
+    var x = A.rafter(span, pitch, oh);
+    $("raf").textContent = "椽木 " + len(x.length, u);
+    $("rafd").textContent = "水平長度 " + len(x.run, u) + " · 屋脊高度 " + len(x.rise, u) + (oh > 0 ? " · 含出簷 " + len(x.total, u) : "") + " · 斜率係數 " + x.slopeFactor.toFixed(3);
+  }
+  function from(id) {
+    var v = num(id);
+    if (id === "rise" || id === "run") { var rise = num("rise"), run = num("run"); pitch = run > 0 && rise >= 0 ? 12 * rise / run : NaN; }
+    else if (id === "pitch") pitch = v;
+    else if (id === "deg") pitch = v >= 0 && v < 85 ? A.pitch12(v) : NaN;
+    else if (id === "pct") pitch = v * 12 / 100;
+    if (isFinite(pitch)) setAll(id);
+    show();
+  }
+  ["rise", "run", "pitch", "deg", "pct"].forEach(function (id) { $(id).addEventListener("input", function () { from(id); }); });
+  ["span", "oh", "unit"].forEach(function (id) { $(id).addEventListener("input", show); $(id).addEventListener("change", show); });
+  setAll(); show();
+})();
+</script></body></html>

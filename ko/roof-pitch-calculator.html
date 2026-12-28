@@ -1,0 +1,107 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지붕 경사 계산기: x/12, 각도, %, 서까래 길이</title>
+<meta name="description" content="무료 지붕 경사 계산기: 높이와 수평 거리, 12당 경사, 각도, %를 서로 변환하고 스팬으로 서까래 길이와 용마루 높이를 구합니다.">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="지붕 경사 계산기: x/12, 각도, %, 서까래 길이"><meta property="og:description" content="무료 지붕 경사 계산기: 높이와 수평 거리, 12당 경사, 각도, %를 서로 변환하고 스팬으로 서까래 길이와 용마루 높이를 구합니다.">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/ko/roof-pitch-calculator.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="지붕 경사 계산기: x/12, 각도, %, 서까래 길이">
+<meta name="twitter:description" content="무료 지붕 경사 계산기: 높이와 수평 거리, 12당 경사, 각도, %를 서로 변환하고 스팬으로 서까래 길이와 용마루 높이를 구합니다."><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/ko/roof-pitch-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/trueangle-site/de/roof-pitch-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/trueangle-site/es/roof-pitch-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/trueangle-site/fr/roof-pitch-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/trueangle-site/ja/roof-pitch-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/trueangle-site/ko/roof-pitch-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/trueangle-site/zh-hans/roof-pitch-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/trueangle-site/zh-hant/roof-pitch-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><meta property="og:locale" content="ko_KR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="zh_TW"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "지붕 경사 계산기", "url": "https://scottzhu.com/trueangle-site/ko/roof-pitch-calculator.html", "description": "높이와 수평 거리, 12당 지붕 경사, 각도, %를 서로 변환하고 스팬으로 서까래 길이와 용마루 높이를 구합니다.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "JavaScript 필요", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/", "sameAs": ["https://apps.apple.com/us/developer/id1037626265"]}, "inLanguage": "ko"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "지붕 경사를 각도로 어떻게 바꾸나요?", "acceptedAnswer": {"@type": "Answer", "text": "지붕 경사를 각도로 바꾸려면 높이를 12로 나누고 아크탄젠트를 구합니다: 각도 = arctan(경사 ÷ 12). 6/12 지붕은 arctan(0.5) = 26.6°입니다."}}, {"@type": "Question", "name": "스팬으로 서까래 길이는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "서까래 길이를 구할 때 수평 거리는 스팬의 절반이고, 서까래 길이 = 수평 거리 × √(1 + (경사 ÷ 12)²)입니다. 스팬 24피트, 6/12라면 수평 거리는 12피트이고 서까래는 처마를 빼고 12 × 1.118 = 13.42피트입니다."}}, {"@type": "Question", "name": "서까래 길이가 곧 자를 길이인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요, 서까래 길이는 자를 길이가 아닙니다. 벽선에서 용마루 중심선까지 서까래 윗면을 따라 잰 이론상의 길이입니다. 자르기 전에 마룻대 두께의 절반을 빼고 처마와 끝단 자르기를 더하세요."}}, {"@type": "Question", "name": "4/12 지붕은 몇 도이고 몇 %인가요?", "acceptedAnswer": {"@type": "Answer", "text": "4/12 지붕은 18.4°이고 경사는 33%입니다."}}]}</script>
+</head><body><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">지붕 경사 계산기</a><a href="online-protractor.html">각도기</a><a href="roof-pitch-chart.html">지붕 경사표</a><a href="../slope-percent-to-degrees.html">경사도와 각도(영어)</a><a href="../support">지원</a></nav>
+<p class="k">무료 도구 · 브라우저에서 작동</p>
+<h1>지붕 경사 계산기</h1>
+<p>높이와 수평 거리, 12당 경사, 각도, % 중 아무것이나 입력하면 나머지가 채워집니다. 스팬을 넣으면 서까래 길이와 용마루 높이가 나옵니다. 모든 계산은 이 페이지에서 이루어집니다.</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid">
+<div><label for="rise">높이</label><input id="rise" type="number" inputmode="decimal" min="0" step="any" value="6"></div>
+<div><label for="run">수평 거리</label><input id="run" type="number" inputmode="decimal" min="0" step="any" value="12"></div></div>
+<div class="grid3">
+<div><label for="pitch">경사(x/12)</label><input id="pitch" type="number" inputmode="decimal" min="0" step="any"></div>
+<div><label for="deg">각도(°)</label><input id="deg" type="number" inputmode="decimal" min="0" max="84.9" step="any"></div>
+<div><label for="pct">경사(%)</label><input id="pct" type="number" inputmode="decimal" min="0" step="any"></div></div>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+<h2>스팬으로 서까래 길이 구하기</h2>
+<div class="grid3">
+<div><label for="span">스팬(벽에서 벽까지)</label><input id="span" type="number" inputmode="decimal" min="0" step="any" value="24"></div>
+<div><label for="oh">처마(수평)</label><input id="oh" type="number" inputmode="decimal" min="0" step="any" value="1"></div>
+<div><label for="unit">단위</label><select id="unit"><option value="ft">피트</option><option value="in">인치</option><option value="m">미터</option></select></div></div>
+<div class="out" aria-live="polite"><p class="big" id="raf">–</p><p id="rafd"></p></div>
+</form>
+
+<h2>사용 방법</h2>
+<p>수평계와 줄자로 지붕을 쟀다면 높이와 수평 거리를 같은 단위로 입력하세요(미국에서는 수평 거리 12인치가 관례지만 어떤 수평 거리든 됩니다). 7/12처럼 경사를 이미 안다면 경사 칸에 7을 입력하세요. 경사계나 도면의 각도(도), 또는 경사 %에서 시작할 수도 있습니다. 지금 입력하는 칸에 나머지 칸이 맞춰집니다.</p>
+<p>서까래는 건물의 외벽에서 외벽까지의 스팬과, 벽 밖으로 수평으로 잰 처마 길이를 입력하세요. 결과는 양쪽 경사가 같은 단순 박공지붕의 일반 서까래 길이입니다.</p>
+<h2>숫자의 의미</h2>
+<ul><li><strong>경사</strong>는 수평 12인치당 높이(인치)입니다: 경사 = 12 × 높이 ÷ 수평 거리.</li>
+<li><strong>각도</strong>는 수평에서 잰 지붕의 각도입니다: arctan(경사 ÷ 12). 12/12 지붕은 45°입니다.</li>
+<li><strong>경사(%)</strong>는 높이 ÷ 수평 거리 × 100이므로 6/12는 50%입니다.</li>
+<li><strong>수평 거리</strong>는 스팬의 절반이고, <strong>용마루 높이</strong>는 벽 윗면에서 용마루까지의 높이입니다: 수평 거리 × 경사 ÷ 12.</li>
+<li><strong>서까래 길이</strong>는 수평 거리 × 경사 계수 √(1 + (경사 ÷ 12)²)이며, 벽선에서 용마루 중심선까지 윗면을 따라 잰 길이입니다. 처마는 자기 길이에 같은 계수를 곱한 만큼 더해집니다.</li></ul>
+<p>서까래 값은 먹매김 길이이지 재단 목록이 아닙니다. 마룻대 두께의 절반을 빼고, 걸침 따내기와 끝단 자르기를 감안하세요. 시공 전에 지역 건축 기준과 지붕재 제조사의 최소 경사를 확인하세요. 인쇄용 표는 <a href="roof-pitch-chart.html">지붕 경사표</a>를, 도로와 경사로의 경사도는 <a href="../slope-percent-to-degrees.html">slope percent to degrees</a>(영어)를 보세요.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>지붕 경사를 각도로 어떻게 바꾸나요?</h3>
+<p>지붕 경사를 각도로 바꾸려면 높이를 12로 나누고 아크탄젠트를 구합니다: 각도 = arctan(경사 ÷ 12). 6/12 지붕은 arctan(0.5) = 26.6°입니다.</p>
+<h3>스팬으로 서까래 길이는 어떻게 계산하나요?</h3>
+<p>서까래 길이를 구할 때 수평 거리는 스팬의 절반이고, 서까래 길이 = 수평 거리 × √(1 + (경사 ÷ 12)²)입니다. 스팬 24피트, 6/12라면 수평 거리는 12피트이고 서까래는 처마를 빼고 12 × 1.118 = 13.42피트입니다.</p>
+<h3>서까래 길이가 곧 자를 길이인가요?</h3>
+<p>아니요, 서까래 길이는 자를 길이가 아닙니다. 벽선에서 용마루 중심선까지 서까래 윗면을 따라 잰 이론상의 길이입니다. 자르기 전에 마룻대 두께의 절반을 빼고 처마와 끝단 자르기를 더하세요.</p>
+<h3>4/12 지붕은 몇 도이고 몇 %인가요?</h3>
+<p>4/12 지붕은 18.4°이고 경사는 33%입니다.</p>
+
+<div class="cta"><h2>iPhone에서 정식 버전 사용하기</h2>
+<p>이 계산기에는 측정값이 필요합니다. Trueangle가 그 값을 잽니다. 서까래나 지붕에 iPhone을 세우면 각도를 0.1°까지 읽고, 12당 지붕 경사와 %도 같은 화면에 보여 줍니다. 각도기, 경사계, 기포 수평계는 무료이며 광고가 없습니다. 한 번 구매하는 Trueangle Pro는 땅에서나 사진으로 지붕선을 재는 카메라 각도기와 각도 저장을 더합니다.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-ko">App Store에서 Trueangle 다운로드</a></p></div>
+<footer>© 2026 Scott Zhu (App Store 개발자 이름: 建慧 朱) · <a href="../privacy">개인정보 처리방침</a> · <a href="../support">지원</a> · <a href="https://scottzhu.com/apps.html">다른 앱</a><!--langs--><br><span class="langs"><a href="../roof-pitch-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/roof-pitch-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/roof-pitch-calculator.html" hreflang="es" lang="es">Español</a> · <a href="../fr/roof-pitch-calculator.html" hreflang="fr" lang="fr">Français</a> · <a href="../ja/roof-pitch-calculator.html" hreflang="ja" lang="ja">日本語</a> · <span lang="ko" aria-current="page">한국어</span> · <a href="../zh-hans/roof-pitch-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/roof-pitch-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script src="../angle.js"></script>
+<script>
+(function () {
+  var A = window.Angle, $ = function (id) { return document.getElementById(id); };
+  var pitch = 6;
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) ? v : NaN; }
+  function r(v, d) { return String(+v.toFixed(d)); }
+  function setAll(except) {
+    var d = A.degFromPitch(pitch);
+    if (except !== "pitch") $("pitch").value = r(pitch, 2);
+    if (except !== "deg") $("deg").value = r(d, 2);
+    if (except !== "pct") $("pct").value = r(pitch / 12 * 100, 1);
+    if (except !== "rise" && except !== "run") { var run = num("run") > 0 ? num("run") : 12; $("run").value = r(run, 3); $("rise").value = r(run * pitch / 12, 3); }
+  }
+  function ftin(ft) {
+    var eighths = Math.round(ft * 12 * 8), f = Math.floor(eighths / 96), rest = eighths - f * 96, inch = Math.floor(rest / 8), e = rest % 8;
+    var frac = ["", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e];
+    return f + "′ " + inch + (frac ? " " + frac : "") + "″";
+  }
+  function len(v, u) { return u === "ft" ? r(v, 2) + " ft (" + ftin(v) + ")" : u === "in" ? r(v, 2) + " in" : r(v, 3) + " m"; }
+  function show() {
+    var ok = isFinite(pitch) && pitch >= 0 && A.pitch12(A.degFromPitch(pitch)) !== null;
+    if (!ok) { $("res").textContent = "85° 미만의 경사를 입력하세요"; $("detail").textContent = ""; $("raf").textContent = "–"; $("rafd").textContent = ""; return; }
+    var d = A.degFromPitch(pitch);
+    $("res").textContent = r(pitch, 2) + "/12 · " + A.label(d) + " · " + Math.round(pitch / 12 * 100) + "%";
+    $("detail").textContent = pitch < 2 ? "완경사 또는 평지붕: 보통 슁글이 아니라 방수 시트(멤브레인) 지붕재를 씁니다." : pitch < 4 ? "완경사: 많은 슁글이 여기서는 방수 하지재를 추가로 깔아야 합니다." : pitch <= 9 ? "주택 지붕에서 흔한 범위입니다." : "급경사: 대부분의 지붕 시공자가 추가 안전 장비를 씁니다.";
+    var span = num("span"), oh = num("oh") || 0, u = $("unit").value;
+    if (!(span > 0)) { $("raf").textContent = "스팬을 입력하세요"; $("rafd").textContent = ""; return; }
+    var x = A.rafter(span, pitch, oh);
+    $("raf").textContent = "서까래 " + len(x.length, u);
+    $("rafd").textContent = "수평 거리 " + len(x.run, u) + " · 용마루 높이 " + len(x.rise, u) + (oh > 0 ? " · 처마 포함 " + len(x.total, u) : "") + " · 경사 계수 " + x.slopeFactor.toFixed(3);
+  }
+  function from(id) {
+    var v = num(id);
+    if (id === "rise" || id === "run") { var rise = num("rise"), run = num("run"); pitch = run > 0 && rise >= 0 ? 12 * rise / run : NaN; }
+    else if (id === "pitch") pitch = v;
+    else if (id === "deg") pitch = v >= 0 && v < 85 ? A.pitch12(v) : NaN;
+    else if (id === "pct") pitch = v * 12 / 100;
+    if (isFinite(pitch)) setAll(id);
+    show();
+  }
+  ["rise", "run", "pitch", "deg", "pct"].forEach(function (id) { $(id).addEventListener("input", function () { from(id); }); });
+  ["span", "oh", "unit"].forEach(function (id) { $(id).addEventListener("input", show); $(id).addEventListener("change", show); });
+  setAll(); show();
+})();
+</script></body></html>
