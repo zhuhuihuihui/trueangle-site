@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roof Pitch Calculator: x/12, Degrees, Percent, Rafter</title>
+<meta name="description" content="Free roof pitch calculator: convert rise and run, pitch per 12, degrees and percent slope, and get the rafter length and ridge height from the span.">
+<link rel="canonical" href="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Roof Pitch Calculator: x/12, Degrees, Percent, Rafter"><meta property="og:description" content="Free roof pitch calculator: convert rise and run, pitch per 12, degrees and percent slope, and get the rafter length and ridge height from the span.">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/roof-pitch-calculator.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Roof Pitch Calculator: x/12, Degrees, Percent, Rafter">
+<meta name="twitter:description" content="Free roof pitch calculator: convert rise and run, pitch per 12, degrees and percent slope, and get the rafter length and ridge height from the span."><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Roof Pitch Calculator", "url": "https://scottzhu.com/trueangle-site/roof-pitch-calculator.html", "description": "Converts rise and run, roof pitch per 12, degrees and percent slope, and works out rafter length and ridge height from the span.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "url": "https://scottzhu.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert roof pitch to degrees?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the rise by 12 and take the arctangent: angle = arctan(pitch ÷ 12). A 6/12 roof is arctan(0.5) = 26.6°."}}, {"@type": "Question", "name": "How is rafter length calculated from the span?", "acceptedAnswer": {"@type": "Answer", "text": "The run is half the span. Rafter length = run × √(1 + (pitch ÷ 12)²). For a 24 ft span at 6/12, the run is 12 ft and the rafter is 12 × 1.118 = 13.42 ft, before any overhang."}}, {"@type": "Question", "name": "Is the rafter length the length to cut?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is the theoretical length along the top of the rafter from the wall line to the ridge center line. Deduct half the ridge board thickness and add the overhang and any tail cut before you cut."}}, {"@type": "Question", "name": "What is a 4/12 roof in degrees and percent?", "acceptedAnswer": {"@type": "Answer", "text": "A 4/12 roof is 18.4° and a 33% slope."}}]}</script>
+</head><body><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">Roof pitch calculator</a><a href="online-protractor.html">Protractor</a><a href="roof-pitch-chart.html">Roof pitch chart</a><a href="slope-percent-to-degrees.html">Slope to degrees</a><a href="support">Support</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Roof pitch calculator</h1>
+<p>Type any one of rise and run, pitch per 12, degrees or percent and the others fill in. Add the span to get the rafter length and ridge height. Everything runs on this page.</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid">
+<div><label for="rise">Rise</label><input id="rise" type="number" inputmode="decimal" min="0" step="any" value="6"></div>
+<div><label for="run">Run</label><input id="run" type="number" inputmode="decimal" min="0" step="any" value="12"></div></div>
+<div class="grid3">
+<div><label for="pitch">Pitch (x/12)</label><input id="pitch" type="number" inputmode="decimal" min="0" step="any"></div>
+<div><label for="deg">Angle (°)</label><input id="deg" type="number" inputmode="decimal" min="0" max="84.9" step="any"></div>
+<div><label for="pct">Slope (%)</label><input id="pct" type="number" inputmode="decimal" min="0" step="any"></div></div>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+<h2>Rafter length from span</h2>
+<div class="grid3">
+<div><label for="span">Span (wall to wall)</label><input id="span" type="number" inputmode="decimal" min="0" step="any" value="24"></div>
+<div><label for="oh">Overhang (level)</label><input id="oh" type="number" inputmode="decimal" min="0" step="any" value="1"></div>
+<div><label for="unit">Unit</label><select id="unit"><option value="ft">feet</option><option value="in">inches</option><option value="m">meters</option></select></div></div>
+<div class="out" aria-live="polite"><p class="big" id="raf">–</p><p id="rafd"></p></div>
+</form>
+
+<h2>How to use it</h2>
+<p>If you measured the roof with a level and tape, type the rise and the run in the same unit (12 inches of run is the US habit, but any run works). If you already know the pitch, such as 7/12, type 7 in the pitch box. You can also start from an angle in degrees, from an inclinometer or a plan, or from a slope percent. The field you are typing in is the one the others follow.</p>
+<p>For rafters, enter the span of the building from outside wall to outside wall, and the overhang measured level past the wall. The result is the common rafter length for a simple gable roof with both sides at the same pitch.</p>
+<h2>What the numbers mean</h2>
+<ul><li><strong>Pitch</strong> is the rise in inches for every 12 inches of run: pitch = 12 × rise ÷ run.</li>
+<li><strong>Angle</strong> is the roof's angle from level: arctan(pitch ÷ 12). A 12/12 roof is 45°.</li>
+<li><strong>Slope percent</strong> is rise ÷ run × 100, so 6/12 is 50%.</li>
+<li><strong>Run</strong> is half the span, and the <strong>ridge height</strong> is how far the ridge sits above the top of the walls: run × pitch ÷ 12.</li>
+<li><strong>Rafter length</strong> is run × the slope factor √(1 + (pitch ÷ 12)²), measured along the top edge from the wall line to the ridge center line. The overhang adds its own length times the same factor.</li></ul>
+<p>The rafter figure is a layout length, not a cut list: deduct half the ridge board, and allow for the birdsmouth and tail cut. Check local code and the roofing maker's minimum pitch before you build. For a printable table, see the <a href="roof-pitch-chart.html">roof pitch chart</a>; for road and ramp grades, see <a href="slope-percent-to-degrees.html">slope percent to degrees</a>.</p>
+
+<h2>FAQ</h2>
+<h3>How do I convert roof pitch to degrees?</h3>
+<p>Divide the rise by 12 and take the arctangent: angle = arctan(pitch ÷ 12). A 6/12 roof is arctan(0.5) = 26.6°.</p>
+<h3>How is rafter length calculated from the span?</h3>
+<p>The run is half the span. Rafter length = run × √(1 + (pitch ÷ 12)²). For a 24 ft span at 6/12, the run is 12 ft and the rafter is 12 × 1.118 = 13.42 ft, before any overhang.</p>
+<h3>Is the rafter length the length to cut?</h3>
+<p>No. It is the theoretical length along the top of the rafter from the wall line to the ridge center line. Deduct half the ridge board thickness and add the overhang and any tail cut before you cut.</p>
+<h3>What is a 4/12 roof in degrees and percent?</h3>
+<p>A 4/12 roof is 18.4° and a 33% slope.</p>
+
+<div class="cta"><h2>Get the full version on iPhone</h2>
+<p>This calculator needs a measurement. Trueangle takes it: stand your iPhone on a rafter or the roof and it reads the angle to 0.1°, with the pitch per 12 and the slope percent on the same screen. The protractor, inclinometer and bubble level are free with no ads. Trueangle Pro, a one-time purchase, adds a camera protractor that measures a roof line from the ground or from a photo, and saved angles.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-tool">Download Trueangle on the App Store</a></p></div>
+<footer>© 2026 Scott Zhu · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script src="angle.js"></script>
+<script>
+(function () {
+  var A = window.Angle, $ = function (id) { return document.getElementById(id); };
+  var pitch = 6;
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) ? v : NaN; }
+  function r(v, d) { return String(+v.toFixed(d)); }
+  function setAll(except) {
+    var d = A.degFromPitch(pitch);
+    if (except !== "pitch") $("pitch").value = r(pitch, 2);
+    if (except !== "deg") $("deg").value = r(d, 2);
+    if (except !== "pct") $("pct").value = r(pitch / 12 * 100, 1);
+    if (except !== "rise" && except !== "run") { var run = num("run") > 0 ? num("run") : 12; $("run").value = r(run, 3); $("rise").value = r(run * pitch / 12, 3); }
+  }
+  function ftin(ft) {
+    var eighths = Math.round(ft * 12 * 8), f = Math.floor(eighths / 96), rest = eighths - f * 96, inch = Math.floor(rest / 8), e = rest % 8;
+    var frac = ["", "1/8", "1/4", "3/8", "1/2", "5/8", "3/4", "7/8"][e];
+    return f + "′ " + inch + (frac ? " " + frac : "") + "″";
+  }
+  function len(v, u) { return u === "ft" ? r(v, 2) + " ft (" + ftin(v) + ")" : u === "in" ? r(v, 2) + " in" : r(v, 3) + " m"; }
+  function show() {
+    var ok = isFinite(pitch) && pitch >= 0 && A.pitch12(A.degFromPitch(pitch)) !== null;
+    if (!ok) { $("res").textContent = "Enter a pitch under 85°"; $("detail").textContent = ""; $("raf").textContent = "–"; $("rafd").textContent = ""; return; }
+    var d = A.degFromPitch(pitch);
+    $("res").textContent = r(pitch, 2) + "/12 · " + A.label(d) + " · " + Math.round(pitch / 12 * 100) + "%";
+    $("detail").textContent = pitch < 2 ? "Low slope or flat: usually membrane roofing, not shingles." : pitch < 4 ? "Low slope: many shingles need extra underlayment here." : pitch <= 9 ? "The common range for house roofs." : "Steep: most roofers use extra safety gear.";
+    var span = num("span"), oh = num("oh") || 0, u = $("unit").value;
+    if (!(span > 0)) { $("raf").textContent = "Enter the span"; $("rafd").textContent = ""; return; }
+    var x = A.rafter(span, pitch, oh);
+    $("raf").textContent = "Rafter " + len(x.length, u);
+    $("rafd").textContent = "Run " + len(x.run, u) + " · ridge height " + len(x.rise, u) + (oh > 0 ? " · with overhang " + len(x.total, u) : "") + " · slope factor " + x.slopeFactor.toFixed(3);
+  }
+  function from(id) {
+    var v = num(id);
+    if (id === "rise" || id === "run") { var rise = num("rise"), run = num("run"); pitch = run > 0 && rise >= 0 ? 12 * rise / run : NaN; }
+    else if (id === "pitch") pitch = v;
+    else if (id === "deg") pitch = v >= 0 && v < 85 ? A.pitch12(v) : NaN;
+    else if (id === "pct") pitch = v * 12 / 100;
+    if (isFinite(pitch)) setAll(id);
+    show();
+  }
+  ["rise", "run", "pitch", "deg", "pct"].forEach(function (id) { $(id).addEventListener("input", function () { from(id); }); });
+  ["span", "oh", "unit"].forEach(function (id) { $(id).addEventListener("input", show); $(id).addEventListener("change", show); });
+  setAll(); show();
+})();
+</script></body></html>

@@ -9,3 +9,19 @@ nav{display:flex;gap:22px;margin-bottom:48px}nav a{font:13px ui-monospace,Menlo,
 footer{margin-top:72px;color:var(--muted);font-size:14px}
 h3{font-weight:700;font-size:17px;margin:24px 0 4px}ol{padding-left:22px;color:#d6dcf2}
 table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px;color:#d6dcf2}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--surface)}th{color:var(--ink)}
+
+/* free web tools */
+.tool{background:var(--surface);border-radius:18px;padding:18px 20px 22px;margin:24px 0}
+.tool label{display:block;font-size:14px;color:#c3cbe8;margin:12px 0 4px}
+.tool input,.tool select,.tool button{font:inherit;color:var(--ink);background:#0d1638;border:1px solid #46538a;border-radius:10px;padding:9px 12px;width:100%;min-height:44px}
+.tool button{cursor:pointer;width:auto;background:#22306a;margin:12px 8px 0 0}.tool button:hover{border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 14px}
+.out{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}.out .big{font-size:34px;font-weight:700;color:var(--gold);line-height:1.2}.out p{margin:6px 0}
+.tryit{border:1px solid #2b3a78;border-radius:14px;padding:12px 16px;margin:20px 0}.tryit a{font-weight:700}
+.note{font-size:14px;color:var(--muted)}
+.protractor{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+.protractor .handle{cursor:grab}.protractor .handle:focus{outline:none}.protractor .handle:focus-visible circle{stroke:#fff;stroke-width:4}
+.bubble{position:relative;width:160px;height:160px;border-radius:50%;border:2px solid #46538a;margin:14px auto}.bubble::after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border:1px solid #46538a;border-radius:50%}
+.bubble i{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;background:var(--gold);transition:transform .08s linear}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:420px){h1{font-size:34px}.grid{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}}
