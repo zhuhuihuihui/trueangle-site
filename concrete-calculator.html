@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concrete Calculator: Slab & Column, Yards and Bags</title>
+<meta name="description" content="Free concrete calculator: cubic yards, cubic feet or m³ for a slab, footing or round column, with 80, 60 and 40 lb or 25 and 20 kg premix bag counts.">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Concrete Calculator: Slab & Column, Yards and Bags"><meta property="og:description" content="Free concrete calculator: cubic yards, cubic feet or m³ for a slab, footing or round column, with 80, 60 and 40 lb or 25 and 20 kg premix bag counts.">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/concrete-calculator.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Concrete Calculator: Slab & Column, Yards and Bags">
+<meta name="twitter:description" content="Free concrete calculator: cubic yards, cubic feet or m³ for a slab, footing or round column, with 80, 60 and 40 lb or 25 and 20 kg premix bag counts."><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/concrete-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/concrete-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/concrete-calculator.html"><meta property="og:locale" content="en_US"><!--/hreflang-->
+<link rel="stylesheet" href="style.css"><!--sz-head--><link rel="stylesheet" href="/assets/sz.css"><script>document.documentElement.classList.add("sz-wait");setTimeout(function(){document.documentElement.classList.remove("sz-wait")},2000)</script><!--/sz-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Concrete Calculator", "url": "https://scottzhu.com/trueangle-site/concrete-calculator.html", "description": "Works out concrete volume in cubic yards, cubic feet or m³ for a slab, footing or round column, and the number of premix bags with a waste allowance.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many 80 lb bags of concrete do I need for a 10 x 10 slab?", "acceptedAnswer": {"@type": "Answer", "text": "A 10 by 10 ft slab 4 inches thick is 33.3 cubic feet, or 1.23 cubic yards. One 80 lb bag of premix makes about 0.60 cubic feet, so that is 56 bags, or 62 bags with 10% extra for waste and uneven ground."}}, {"@type": "Question", "name": "How do I calculate cubic yards of concrete?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply length × width × thickness in feet to get cubic feet, then divide by 27. Thickness in inches must be divided by 12 first: a 4 inch slab is 0.333 ft."}}, {"@type": "Question", "name": "How much concrete is in a round column or post hole?", "acceptedAnswer": {"@type": "Answer", "text": "The volume of a round column is π × radius² × height. A 12 inch diameter tube 4 ft high holds π × 0.5² × 4 = 3.14 cubic feet, about seven 60 lb bags."}}, {"@type": "Question", "name": "How much extra concrete should I order?", "acceptedAnswer": {"@type": "Answer", "text": "Plan on 5 to 10% extra for a formed slab and more for an uneven sub-base or dug holes. Running short in the middle of a pour leaves a cold joint, so it is cheaper to have a bag left over."}}, {"@type": "Question", "name": "How much does one bag of concrete make?", "acceptedAnswer": {"@type": "Answer", "text": "Typical yields are about 0.60 cubic feet for an 80 lb bag, 0.45 for 60 lb and 0.30 for 40 lb. In metric, a 25 kg bag makes about 0.012 m³ and a 20 kg bag about 0.0096 m³. Check the yield printed on your brand's bag."}}]}</script>
+</head><body class="sz" data-app="trueangle"><!--sz-bar--><header class="sz-bar"><div class="sz-wrap"><a class="sz-brand" href="/"><span class="sz-mark">SZ</span>Scott Zhu</a><nav aria-label="Site"><a class="sz-hide" href="/apps.html">Apps</a><a class="sz-hide" href="/apps.html#tools">Free tools</a><a class="sz-cta" href="/#hello">Say hello</a></nav></div></header><!--/sz-bar--><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">Roof pitch calculator</a><a href="online-protractor.html">Protractor</a><a href="concrete-calculator.html">Concrete calculator</a><a href="roof-pitch-chart.html">Roof pitch chart</a><a href="slope-percent-to-degrees.html">Slope to degrees</a><a href="support">Support</a><a href="privacy">Privacy</a></nav>
+<p class="k">Free tool · works in your browser</p>
+<h1>Concrete calculator</h1>
+<p>Work out how much concrete a slab, footing or round column needs, in cubic yards and cubic feet or in cubic meters, and how many bags of premix to buy. Everything runs on this page.</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid3">
+<div><label for="shape">Pour</label><select id="shape"><option value="slab">Slab or footing</option><option value="col">Round column or post hole</option></select></div>
+<div><label for="units">Units</label><select id="units"><option value="us">feet and inches</option><option value="m">meters and cm</option></select></div>
+<div><label for="waste">Extra for waste (%)</label><input id="waste" type="number" inputmode="decimal" min="0" max="50" step="1" value="10"></div></div>
+<div class="grid3" id="slabIn">
+<div><label for="len" id="lenL">Length (ft)</label><input id="len" type="number" inputmode="decimal" min="0" step="any" value="10"></div>
+<div><label for="wid" id="widL">Width (ft)</label><input id="wid" type="number" inputmode="decimal" min="0" step="any" value="10"></div>
+<div><label for="thk" id="thkL">Thickness (in)</label><input id="thk" type="number" inputmode="decimal" min="0" step="any" value="4"></div></div>
+<div class="grid3" id="colIn" style="display:none">
+<div><label for="dia" id="diaL">Diameter (in)</label><input id="dia" type="number" inputmode="decimal" min="0" step="any" value="12"></div>
+<div><label for="hgt" id="hgtL">Height or depth (ft)</label><input id="hgt" type="number" inputmode="decimal" min="0" step="any" value="4"></div>
+<div><label for="cnt">How many</label><input id="cnt" type="number" inputmode="numeric" min="1" step="1" value="1"></div></div>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>How to use it</h2>
+<p>Pick a slab (a patio, shed base, footing or walkway) or a round column (a sonotube, post hole or pier). Enter the sizes in feet and inches, or switch to meters and centimeters. For several identical post holes, set how many. The waste allowance covers spillage, an uneven sub-base and forms that bow, and 10% is a sensible start.</p>
+<p>The result gives the volume to order from a ready-mix supplier and the number of premix bags if you are mixing by hand. Ready-mix is usually sold by the cubic yard or cubic meter, and many suppliers have a minimum load, so for anything over about one cubic yard compare the price of a delivery against a pallet of bags.</p>
+<h2>The formulas</h2>
+<ul><li><strong>Slab:</strong> length × width × thickness. In US units, convert the thickness from inches to feet (÷ 12), then cubic feet ÷ 27 = cubic yards.</li>
+<li><strong>Round column:</strong> π × (diameter ÷ 2)² × height, times the number of columns.</li>
+<li><strong>Order volume:</strong> volume × (1 + waste ÷ 100).</li>
+<li><strong>Bags:</strong> order volume ÷ the bag yield, rounded up. Yields used here: 80 lb ≈ 0.60 ft³, 60 lb ≈ 0.45 ft³, 40 lb ≈ 0.30 ft³, 25 kg ≈ 0.012 m³, 20 kg ≈ 0.0096 m³.</li></ul>
+<p>Yields vary a little by brand and mix, so check the bag. Before you pour, check that the forms are level, or sloped about 1/8 to 1/4 inch per foot away from a house for drainage; the <a href="slope-percent-to-degrees.html">slope to degrees converter</a> turns that into an angle.</p>
+
+<h2>FAQ</h2>
+<h3>How many 80 lb bags of concrete do I need for a 10 x 10 slab?</h3>
+<p>A 10 by 10 ft slab 4 inches thick is 33.3 cubic feet, or 1.23 cubic yards. One 80 lb bag of premix makes about 0.60 cubic feet, so that is 56 bags, or 62 bags with 10% extra for waste and uneven ground.</p>
+<h3>How do I calculate cubic yards of concrete?</h3>
+<p>Multiply length × width × thickness in feet to get cubic feet, then divide by 27. Thickness in inches must be divided by 12 first: a 4 inch slab is 0.333 ft.</p>
+<h3>How much concrete is in a round column or post hole?</h3>
+<p>The volume of a round column is π × radius² × height. A 12 inch diameter tube 4 ft high holds π × 0.5² × 4 = 3.14 cubic feet, about seven 60 lb bags.</p>
+<h3>How much extra concrete should I order?</h3>
+<p>Plan on 5 to 10% extra for a formed slab and more for an uneven sub-base or dug holes. Running short in the middle of a pour leaves a cold joint, so it is cheaper to have a bag left over.</p>
+<h3>How much does one bag of concrete make?</h3>
+<p>Typical yields are about 0.60 cubic feet for an 80 lb bag, 0.45 for 60 lb and 0.30 for 40 lb. In metric, a 25 kg bag makes about 0.012 m³ and a 20 kg bag about 0.0096 m³. Check the yield printed on your brand's bag.</p>
+
+<div class="cta"><h2>Check the forms with your iPhone</h2>
+<p>Trueangle turns your iPhone into a bubble level, inclinometer and protractor. Lay it on a form board or screed to see whether it is level, or read the slope in degrees, percent and pitch per 12 to set drainage fall. The level, inclinometer and protractor are free with no ads; Trueangle Pro, a one-time purchase, adds a camera protractor and saved angles.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-tool">Download Trueangle on the App Store</a></p></div>
+<footer>© 2026 Scott Zhu (App Store developer name: 建慧 朱) · <a href="privacy">Privacy</a> · <a href="support">Support</a> · <a href="https://scottzhu.com/apps.html">More apps</a></footer></main>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) && v >= 0 ? v : NaN; }
+  function up(x) { return Math.ceil(x - 1e-9); }
+  function f(v, d) { return v.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: d }); }
+  function labels() {
+    var us = $("units").value === "us";
+    $("lenL").textContent = "Length (" + (us ? "ft" : "m") + ")"; $("widL").textContent = "Width (" + (us ? "ft" : "m") + ")";
+    $("thkL").textContent = "Thickness (" + (us ? "in" : "cm") + ")"; $("diaL").textContent = "Diameter (" + (us ? "in" : "cm") + ")";
+    $("hgtL").textContent = "Height or depth (" + (us ? "ft" : "m") + ")";
+  }
+  function show() {
+    var us = $("units").value === "us", slab = $("shape").value === "slab";
+    $("slabIn").style.display = slab ? "" : "none"; $("colIn").style.display = slab ? "none" : "";
+    var w = num("waste"); if (!isFinite(w)) w = 0;
+    var m3;
+    if (slab) {
+      var L = num("len"), W = num("wid"), T = num("thk");
+      if (!(L > 0 && W > 0 && T > 0)) { $("res").textContent = "Enter the length, width and thickness"; $("detail").textContent = ""; return; }
+      m3 = us ? L * 0.3048 * W * 0.3048 * T * 0.0254 : L * W * T / 100;
+    } else {
+      var D = num("dia"), H = num("hgt"), n = Math.max(1, Math.round(num("cnt") || 1));
+      if (!(D > 0 && H > 0)) { $("res").textContent = "Enter the diameter and height"; $("detail").textContent = ""; return; }
+      var r = us ? D * 0.0254 / 2 : D / 200, h = us ? H * 0.3048 : H;
+      m3 = Math.PI * r * r * h * n;
+    }
+    var order = m3 * (1 + w / 100);
+    var ft3 = order / Math.pow(0.3048, 3), yd3 = ft3 / 27;
+    if (us) {
+      $("res").textContent = f(yd3, 2) + " yd³ · " + f(ft3, 1) + " ft³";
+      $("detail").textContent = "Premix: " + up(ft3 / 0.60) + " × 80 lb, or " + up(ft3 / 0.45) + " × 60 lb, or " + up(ft3 / 0.30) + " × 40 lb bags" + (w > 0 ? " (includes " + f(w, 0) + "% extra; " + f(m3 / Math.pow(0.3048, 3) / 27, 2) + " yd³ without it)" : "") + ".";
+    } else {
+      $("res").textContent = f(order, 3) + " m³";
+      $("detail").textContent = "Premix: " + up(order / 0.012) + " × 25 kg, or " + up(order / 0.0096) + " × 20 kg bags" + (w > 0 ? " (includes " + f(w, 0) + "% extra; " + f(m3, 3) + " m³ without it)" : "") + ".";
+    }
+  }
+  $("units").addEventListener("change", function () {
+    var us = $("units").value === "us";
+    if (us) { $("len").value = 10; $("wid").value = 10; $("thk").value = 4; $("dia").value = 12; $("hgt").value = 4; }
+    else { $("len").value = 3; $("wid").value = 3; $("thk").value = 10; $("dia").value = 30; $("hgt").value = 1.2; }
+    labels(); show();
+  });
+  ["shape", "waste", "len", "wid", "thk", "dia", "hgt", "cnt"].forEach(function (id) { $(id).addEventListener("input", show); $(id).addEventListener("change", show); });
+  labels(); show();
+})();
+</script><!--sz-js--><script src="/assets/sz.js"></script><!--/sz-js--></body></html>
