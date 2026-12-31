@@ -1,0 +1,100 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calcul béton : dalle et poteau, m³ et sacs</title>
+<meta name="description" content="Calculateur de béton gratuit : volume en m³ pour une dalle, une semelle ou un poteau rond, avec le nombre de sacs de 25 et 20 kg et une marge de perte.">
+<meta name="apple-itunes-app" content="app-id=6838468040">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Scott Zhu Apps">
+<meta property="og:title" content="Calcul béton : dalle et poteau, m³ et sacs"><meta property="og:description" content="Calculateur de béton gratuit : volume en m³ pour une dalle, une semelle ou un poteau rond, avec le nombre de sacs de 25 et 20 kg et une marge de perte.">
+<meta property="og:url" content="https://scottzhu.com/trueangle-site/fr/concrete-calculator.html"><meta property="og:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calcul béton : dalle et poteau, m³ et sacs">
+<meta name="twitter:description" content="Calculateur de béton gratuit : volume en m³ pour une dalle, une semelle ou un poteau rond, avec le nombre de sacs de 25 et 20 kg et une marge de perte."><meta name="twitter:image" content="https://scottzhu.com/trueangle-site/shot.jpg">
+<!--hreflang--><link rel="canonical" href="https://scottzhu.com/trueangle-site/fr/concrete-calculator.html"><link rel="alternate" hreflang="en" href="https://scottzhu.com/trueangle-site/concrete-calculator.html"><link rel="alternate" hreflang="de" href="https://scottzhu.com/trueangle-site/de/concrete-calculator.html"><link rel="alternate" hreflang="es" href="https://scottzhu.com/trueangle-site/es/concrete-calculator.html"><link rel="alternate" hreflang="fr" href="https://scottzhu.com/trueangle-site/fr/concrete-calculator.html"><link rel="alternate" hreflang="ja" href="https://scottzhu.com/trueangle-site/ja/concrete-calculator.html"><link rel="alternate" hreflang="ko" href="https://scottzhu.com/trueangle-site/ko/concrete-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://scottzhu.com/trueangle-site/zh-hans/concrete-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://scottzhu.com/trueangle-site/zh-hant/concrete-calculator.html"><link rel="alternate" hreflang="x-default" href="https://scottzhu.com/trueangle-site/concrete-calculator.html"><meta property="og:locale" content="fr_FR"><!--/hreflang-->
+<link rel="stylesheet" href="../style.css"><!--sz-head--><link rel="stylesheet" href="/assets/sz.css"><script>document.documentElement.classList.add("sz-wait");setTimeout(function(){document.documentElement.classList.remove("sz-wait")},2000)</script><!--/sz-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul de béton", "url": "https://scottzhu.com/trueangle-site/fr/concrete-calculator.html", "description": "Calcule le volume de béton en m³, pieds cubes ou yards cubes pour une dalle, une semelle ou un poteau rond, et le nombre de sacs avec une marge de perte.", "inLanguage": "fr", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Scott Zhu", "alternateName": "建慧 朱", "url": "https://scottzhu.com/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Combien de sacs de béton de 25 kg pour 1 m³ ?", "acceptedAnswer": {"@type": "Answer", "text": "Un sac de 25 kg de béton prêt à gâcher donne environ 0,012 m³, donc 1 m³ demande environ 84 sacs, ou 92 avec 10 % de marge. Vérifiez le rendement indiqué sur le sac."}}, {"@type": "Question", "name": "Comment calculer le béton d’une dalle ?", "acceptedAnswer": {"@type": "Answer", "text": "Longueur × largeur × épaisseur en mètres donne le volume en m³. Une dalle de 3 × 3 m et 10 cm d’épaisseur demande 0,9 m³, ou 0,99 m³ avec 10 % de marge."}}, {"@type": "Question", "name": "Combien de béton pour un trou de poteau rond ?", "acceptedAnswer": {"@type": "Answer", "text": "Le volume vaut π × rayon² × profondeur. Un trou de 30 cm de diamètre et 80 cm de profondeur contient π × 0,15² × 0,8 = 0,057 m³, soit environ 5 sacs de 25 kg."}}]}</script>
+</head><body class="sz" data-app="trueangle"><!--sz-bar--><header class="sz-bar"><div class="sz-wrap"><a class="sz-brand" href="/"><span class="sz-mark">SZ</span>Scott Zhu</a><nav aria-label="Site"><a class="sz-hide" href="/apps.html">Apps</a><a class="sz-hide" href="/apps.html#tools">Outils gratuits</a><a class="sz-cta" href="/#hello">Contact</a></nav></div></header><!--/sz-bar--><main>
+<nav><a href="./">Trueangle</a><a href="roof-pitch-calculator.html">Calcul de pente de toit</a><a href="concrete-calculator.html">Calcul béton</a><a href="online-protractor.html">Rapporteur</a><a href="roof-pitch-chart.html">Tableau des pentes</a><a href="../slope-percent-to-degrees.html">Pente en degrés (EN)</a><a href="../support">Assistance</a></nav>
+<p class="k">Outil gratuit · fonctionne dans le navigateur</p>
+<h1>Calcul de béton</h1>
+<p>Calculez la quantité de béton pour une dalle, une semelle ou un poteau rond, en mètres cubes ou en yards cubes, et le nombre de sacs de béton prêt à gâcher à acheter. Tout fonctionne sur cette page.</p>
+
+<form class="tool" onsubmit="return false">
+<div class="grid3">
+<div><label for="shape">Ouvrage</label><select id="shape"><option value="slab">Dalle ou semelle</option><option value="col">Poteau rond ou trou de poteau</option></select></div>
+<div><label for="units">Unités</label><select id="units"><option value="m">mètres et cm</option><option value="us">pieds et pouces</option></select></div>
+<div><label for="waste">Marge de perte (%)</label><input id="waste" type="number" inputmode="decimal" min="0" max="50" step="1" value="10"></div></div>
+<div class="grid3" id="slabIn">
+<div><label for="len" id="lenL">Longueur</label><input id="len" type="number" inputmode="decimal" min="0" step="any" value="3"></div>
+<div><label for="wid" id="widL">Largeur</label><input id="wid" type="number" inputmode="decimal" min="0" step="any" value="3"></div>
+<div><label for="thk" id="thkL">Épaisseur</label><input id="thk" type="number" inputmode="decimal" min="0" step="any" value="10"></div></div>
+<div class="grid3" id="colIn" style="display:none">
+<div><label for="dia" id="diaL">Diamètre</label><input id="dia" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+<div><label for="hgt" id="hgtL">Hauteur ou profondeur</label><input id="hgt" type="number" inputmode="decimal" min="0" step="any" value="1.2"></div>
+<div><label for="cnt">Nombre</label><input id="cnt" type="number" inputmode="numeric" min="1" step="1" value="1"></div></div>
+<div class="out" aria-live="polite"><p class="big" id="res">–</p><p id="detail"></p></div>
+</form>
+
+<h2>Mode d’emploi</h2>
+<p>Choisissez une dalle (terrasse, abri de jardin, semelle filante, allée) ou un poteau rond (coffrage carton, trou de poteau, plot). Saisissez les cotes en mètres et centimètres. La marge couvre les pertes, un sol irrégulier et un coffrage qui bouge ; 10 % est un bon départ. Au-delà d’environ un mètre cube, comparez avec du béton prêt à l’emploi livré.</p>
+<h2>Les formules</h2>
+<ul><li><strong>Dalle :</strong> longueur × largeur × épaisseur (épaisseur de cm en m : ÷ 100).</li><li><strong>Poteau rond :</strong> π × (diamètre ÷ 2)² × hauteur, fois le nombre.</li><li><strong>Volume à commander :</strong> volume × (1 + marge ÷ 100).</li><li><strong>Sacs :</strong> volume à commander ÷ rendement du sac, arrondi au-dessus. Ici : 25 kg ≈ 0,012 m³, 20 kg ≈ 0,0096 m³.</li></ul>
+
+<h2>FAQ</h2>
+<h3>Combien de sacs de béton de 25 kg pour 1 m³ ?</h3>
+<p>Un sac de 25 kg de béton prêt à gâcher donne environ 0,012 m³, donc 1 m³ demande environ 84 sacs, ou 92 avec 10 % de marge. Vérifiez le rendement indiqué sur le sac.</p>
+<h3>Comment calculer le béton d’une dalle ?</h3>
+<p>Longueur × largeur × épaisseur en mètres donne le volume en m³. Une dalle de 3 × 3 m et 10 cm d’épaisseur demande 0,9 m³, ou 0,99 m³ avec 10 % de marge.</p>
+<h3>Combien de béton pour un trou de poteau rond ?</h3>
+<p>Le volume vaut π × rayon² × profondeur. Un trou de 30 cm de diamètre et 80 cm de profondeur contient π × 0,15² × 0,8 = 0,057 m³, soit environ 5 sacs de 25 kg.</p>
+
+<div class="cta"><h2>Vérifiez le coffrage avec votre iPhone</h2>
+<p>Trueangle transforme votre iPhone en niveau à bulle, inclinomètre et rapporteur. Posez-le sur une planche de coffrage pour voir si elle est de niveau, ou lisez la pente en degrés et en pourcentage pour l’écoulement. Le niveau, l’inclinomètre et le rapporteur sont gratuits et sans publicité ; Trueangle Pro, un achat unique, ajoute un rapporteur caméra et des angles enregistrés.</p>
+<p><a class="btn" href="https://apps.apple.com/app/id6838468040?ct=web-trueangle-tool">Télécharger Trueangle sur l’App Store</a></p></div>
+<footer>© 2026 Scott Zhu (nom du développeur sur l'App Store : 建慧 朱) · <a href="../privacy">Confidentialité</a> · <a href="../support">Assistance</a> · <a href="https://scottzhu.com/apps.html">Autres apps</a><!--langs--><br><span class="langs"><a href="../concrete-calculator.html" hreflang="en" lang="en">English</a> · <a href="../de/concrete-calculator.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/concrete-calculator.html" hreflang="es" lang="es">Español</a> · <span lang="fr" aria-current="page">Français</span> · <a href="../ja/concrete-calculator.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/concrete-calculator.html" hreflang="ko" lang="ko">한국어</a> · <a href="../zh-hans/concrete-calculator.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="../zh-hant/concrete-calculator.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></span><!--/langs--></footer></main>
+<script>
+(function () {
+  var S = {"len": "Longueur", "wid": "Largeur", "thk": "Épaisseur", "dia": "Diamètre", "hgt": "Hauteur ou profondeur", "e1": "Saisissez longueur, largeur et épaisseur", "e2": "Saisissez diamètre et hauteur", "premix": "Béton en sac", "or_": "ou", "bags": "sacs", "inc": "marge de {w} % comprise ; {v} sans"}, LANG = document.documentElement.lang;
+  var $ = function (id) { return document.getElementById(id); };
+  function num(id) { var v = parseFloat($(id).value); return isFinite(v) && v >= 0 ? v : NaN; }
+  function up(x) { return Math.ceil(x - 1e-9); }
+  function f(v, d) { return v.toLocaleString(LANG, { maximumFractionDigits: d, minimumFractionDigits: d }); }
+  function labels() {
+    var us = $("units").value === "us", L = us ? "ft" : "m", s = us ? "in" : "cm";
+    $("lenL").textContent = S.len + " (" + L + ")"; $("widL").textContent = S.wid + " (" + L + ")";
+    $("thkL").textContent = S.thk + " (" + s + ")"; $("diaL").textContent = S.dia + " (" + s + ")"; $("hgtL").textContent = S.hgt + " (" + L + ")";
+  }
+  function show() {
+    var us = $("units").value === "us", slab = $("shape").value === "slab";
+    $("slabIn").style.display = slab ? "" : "none"; $("colIn").style.display = slab ? "none" : "";
+    var w = num("waste"); if (!isFinite(w)) w = 0;
+    var m3;
+    if (slab) {
+      var L = num("len"), W = num("wid"), T = num("thk");
+      if (!(L > 0 && W > 0 && T > 0)) { $("res").textContent = S.e1; $("detail").textContent = ""; return; }
+      m3 = us ? L * 0.3048 * W * 0.3048 * T * 0.0254 : L * W * T / 100;
+    } else {
+      var D = num("dia"), H = num("hgt"), n = Math.max(1, Math.round(num("cnt") || 1));
+      if (!(D > 0 && H > 0)) { $("res").textContent = S.e2; $("detail").textContent = ""; return; }
+      var r = us ? D * 0.0254 / 2 : D / 200, h = us ? H * 0.3048 : H;
+      m3 = Math.PI * r * r * h * n;
+    }
+    var order = m3 * (1 + w / 100);
+    var ft3 = order / Math.pow(0.3048, 3), yd3 = ft3 / 27;
+    if (us) {
+      $("res").textContent = f(yd3, 2) + " yd³ · " + f(ft3, 1) + " ft³";
+      $("detail").textContent = S.premix + ": " + up(ft3 / 0.60) + " × 80 lb " + S.or_ + " " + up(ft3 / 0.45) + " × 60 lb " + S.or_ + " " + up(ft3 / 0.30) + " × 40 lb " + S.bags + (w > 0 ? " (" + S.inc.replace("{w}", f(w, 0)).replace("{v}", f(m3 / Math.pow(0.3048, 3) / 27, 2) + " yd³") + ")" : "") + ".";
+    } else {
+      $("res").textContent = f(order, 3) + " m³";
+      $("detail").textContent = S.premix + ": " + up(order / 0.012) + " × 25 kg " + S.or_ + " " + up(order / 0.0096) + " × 20 kg " + S.bags + (w > 0 ? " (" + S.inc.replace("{w}", f(w, 0)).replace("{v}", f(m3, 3) + " m³") + ")" : "") + ".";
+    }
+  }
+  $("units").addEventListener("change", function () {
+    var us = $("units").value === "us";
+    if (us) { $("len").value = 10; $("wid").value = 10; $("thk").value = 4; $("dia").value = 12; $("hgt").value = 4; }
+    else { $("len").value = 3; $("wid").value = 3; $("thk").value = 10; $("dia").value = 30; $("hgt").value = 1.2; }
+    labels(); show();
+  });
+  ["shape", "waste", "len", "wid", "thk", "dia", "hgt", "cnt"].forEach(function (id) { $(id).addEventListener("input", show); $(id).addEventListener("change", show); });
+  $("units").value = "m"; $("len").value = 3; $("wid").value = 3; $("thk").value = 10; $("dia").value = 30; $("hgt").value = 1.2;
+  labels(); show();
+})();
+</script><!--sz-js--><script src="/assets/sz.js"></script><!--/sz-js--></body></html>
